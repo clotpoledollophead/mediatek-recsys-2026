@@ -110,6 +110,8 @@ implicit-feedback evaluation, not a claim of production performance.
 - `src/data.py`: Amazon loader, input schema normalisation, chronological split.
 - `src/model.py`: graph propagation, Mamba text encoder, and fused ranker.
 - `src/train.py`: end-to-end command-line training and testing.
+- `dataset-eda/amazon23/`: EDA on Amazon Reviews 2023 category metadata and its implications
+  for this pipeline (see its `report.md`).
 
 ## multi-agent Mamba-RL pipeline
 

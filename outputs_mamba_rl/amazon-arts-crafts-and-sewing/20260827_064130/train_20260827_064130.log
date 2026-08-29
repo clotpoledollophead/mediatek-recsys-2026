@@ -1,0 +1,109 @@
+2026-08-27 06:41:30,637 | INFO | run_id=20260827_064130 dataset=amazon-arts-crafts-and-sewing device=cuda
+2026-08-27 06:41:30,637 | INFO | EXPERIMENT_NOTE 
+2026-08-27 06:41:30,637 | INFO | EXPERIMENT_CONFIG {"batch_size": 128, "cache_dir": "/workspace/C111950020/cache", "candidates": 64, "coordinator_epochs": 2, "coordinator_lr": 0.0002, "data_path": null, "dataset": "amazon-arts-crafts-and-sewing", "device": "cuda", "dim": 128, "early_stopping_patience": 12, "entropy_coef": 0.01, "eval_batch_size": 128, "experiment_note": "", "full_catalog_supervised": false, "generate_reasons": true, "item_vector_artifact": null, "joint_lr": 5e-05, "lora_alpha": 16.0, "lora_dropout": 0.05, "lora_rank": 8, "lr_patience": 3, "max_events": null, "max_history": 100, "max_transitions": 500000, "min_rating": 4.0, "min_user_events": 5, "monitor_metric": "ndcg@10", "output_dir": "/workspace/C111950020/\u806f\u767c\u79d1/MediaTek_2026_project/outputs_mamba_rl", "popularity_alpha": 0.0, "reason_count": 20, "reason_max_new_tokens": 40, "resume_checkpoint": null, "rl_epochs": 20, "seed": 25252, "short_window": 10, "skip_mamba": false, "specialist_epochs": 3, "specialist_lr": 0.0002, "specialization_coef": 0.01, "supervised_coef": 0.1, "target_recall_at_10": 0.15, "transition_beta": 0.0, "validate_every_steps": 1000}
+2026-08-27 06:58:21,565 | INFO | users=302492 items=490371 train_interactions=2268944
+2026-08-27 06:58:21,566 | INFO | CATALOG_PRIORS popularity_alpha=0.000000 transition_beta=0.000000 source=train_histories_only enabled=False
+2026-08-27 15:56:50,382 | INFO | ITEM_VECTOR_ARTIFACT path=/workspace/C111950020/cache/mamba_multi_agent/amazon-arts-crafts-and-sewing_490371_c6b871a2320c.pt fingerprint=c6b871a2320c
+2026-08-27 15:56:52,029 | INFO | agent_parameters={'long': 8321, 'short': 8321, 'coordinator': 7185, 'shared_projection': 327680}
+2026-08-27 15:56:54,162 | INFO | training_transitions=500000
+2026-08-27 15:56:54,162 | INFO | schedule specialist_epochs=3 coordinator_epochs=2 rl_epochs=20 validate_every_steps=1000 monitor=ndcg@10 early_stopping_patience=12
+2026-08-27 16:01:54,297 | INFO | VALID_STEP step=1000 stage=specialists epoch=1 ndcg@10=0.002355 recall@10=0.003924 improved=True
+2026-08-27 16:01:54,301 | INFO | BEST_CHECKPOINT step=1000 stage=specialists ndcg@10=0.002355 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 16:06:49,087 | INFO | VALID_STEP step=2000 stage=specialists epoch=1 ndcg@10=0.002141 recall@10=0.003630 improved=False
+2026-08-27 16:11:44,154 | INFO | VALID_STEP step=3000 stage=specialists epoch=1 ndcg@10=0.001540 recall@10=0.002704 improved=False
+2026-08-27 16:14:19,803 | INFO | stage=specialists epoch=1 loss=7.001837 steps=3907 transitions/s=726.78
+2026-08-27 16:16:32,312 | INFO | VALID_STEP step=4000 stage=specialists epoch=2 ndcg@10=0.001974 recall@10=0.003431 improved=False
+2026-08-27 16:21:22,684 | INFO | VALID_STEP step=5000 stage=specialists epoch=2 ndcg@10=0.002203 recall@10=0.003861 improved=False
+2026-08-27 16:26:17,203 | INFO | VALID_STEP step=6000 stage=specialists epoch=2 ndcg@10=0.002936 recall@10=0.005068 improved=True
+2026-08-27 16:26:17,208 | INFO | BEST_CHECKPOINT step=6000 stage=specialists ndcg@10=0.002936 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 16:31:10,402 | INFO | VALID_STEP step=7000 stage=specialists epoch=2 ndcg@10=0.003963 recall@10=0.006582 improved=True
+2026-08-27 16:31:10,406 | INFO | BEST_CHECKPOINT step=7000 stage=specialists ndcg@10=0.003963 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 16:33:31,172 | INFO | stage=specialists epoch=2 loss=6.151123 steps=3907 transitions/s=737.05
+2026-08-27 16:36:01,632 | INFO | VALID_STEP step=8000 stage=specialists epoch=3 ndcg@10=0.005297 recall@10=0.008552 improved=True
+2026-08-27 16:36:01,637 | INFO | BEST_CHECKPOINT step=8000 stage=specialists ndcg@10=0.005297 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 16:40:54,714 | INFO | VALID_STEP step=9000 stage=specialists epoch=3 ndcg@10=0.004011 recall@10=0.006942 improved=False
+2026-08-27 16:45:48,848 | INFO | VALID_STEP step=10000 stage=specialists epoch=3 ndcg@10=0.006235 recall@10=0.010328 improved=True
+2026-08-27 16:45:48,852 | INFO | BEST_CHECKPOINT step=10000 stage=specialists ndcg@10=0.006235 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 16:50:41,547 | INFO | VALID_STEP step=11000 stage=specialists epoch=3 ndcg@10=0.006802 recall@10=0.011038 improved=True
+2026-08-27 16:50:41,551 | INFO | BEST_CHECKPOINT step=11000 stage=specialists ndcg@10=0.006802 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 16:52:47,105 | INFO | stage=specialists epoch=3 loss=5.478847 steps=3907 transitions/s=732.18
+2026-08-27 16:55:13,058 | INFO | VALID_STEP step=12000 stage=coordinator epoch=1 ndcg@10=0.008417 recall@10=0.013538 improved=True
+2026-08-27 16:55:13,062 | INFO | BEST_CHECKPOINT step=12000 stage=coordinator ndcg@10=0.008417 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 16:55:13,062 | INFO | LEARNING_RATE step=12000 stage=coordinator lr=0.0002
+2026-08-27 16:58:25,658 | INFO | VALID_STEP step=13000 stage=coordinator epoch=1 ndcg@10=0.008385 recall@10=0.013514 improved=False
+2026-08-27 16:58:25,658 | INFO | LEARNING_RATE step=13000 stage=coordinator lr=0.0002
+2026-08-27 17:01:39,501 | INFO | VALID_STEP step=14000 stage=coordinator epoch=1 ndcg@10=0.008340 recall@10=0.013438 improved=False
+2026-08-27 17:01:39,501 | INFO | LEARNING_RATE step=14000 stage=coordinator lr=0.0002
+2026-08-27 17:04:52,815 | INFO | VALID_STEP step=15000 stage=coordinator epoch=1 ndcg@10=0.008330 recall@10=0.013495 improved=False
+2026-08-27 17:04:52,815 | INFO | LEARNING_RATE step=15000 stage=coordinator lr=0.0002
+2026-08-27 17:05:34,226 | INFO | stage=coordinator epoch=1 loss=2.597121 steps=3907 transitions/s=1922.19
+2026-08-27 17:08:04,909 | INFO | VALID_STEP step=16000 stage=coordinator epoch=2 ndcg@10=0.008395 recall@10=0.013554 improved=False
+2026-08-27 17:08:04,909 | INFO | LEARNING_RATE step=16000 stage=coordinator lr=0.0001
+2026-08-27 17:11:18,739 | INFO | VALID_STEP step=17000 stage=coordinator epoch=2 ndcg@10=0.008361 recall@10=0.013495 improved=False
+2026-08-27 17:11:18,739 | INFO | LEARNING_RATE step=17000 stage=coordinator lr=0.0001
+2026-08-27 17:14:30,662 | INFO | VALID_STEP step=18000 stage=coordinator epoch=2 ndcg@10=0.008283 recall@10=0.013382 improved=False
+2026-08-27 17:14:30,662 | INFO | LEARNING_RATE step=18000 stage=coordinator lr=0.0001
+2026-08-27 17:17:43,681 | INFO | VALID_STEP step=19000 stage=coordinator epoch=2 ndcg@10=0.008286 recall@10=0.013369 improved=False
+2026-08-27 17:17:43,681 | INFO | LEARNING_RATE step=19000 stage=coordinator lr=0.0001
+2026-08-27 17:18:18,556 | INFO | stage=coordinator epoch=2 loss=2.591946 steps=3907 transitions/s=1928.54
+2026-08-27 17:21:42,353 | INFO | VALID_STEP step=20000 stage=joint epoch=1 ndcg@10=0.010806 recall@10=0.016688 improved=True
+2026-08-27 17:21:42,357 | INFO | BEST_CHECKPOINT step=20000 stage=joint ndcg@10=0.010806 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 17:21:42,357 | INFO | LEARNING_RATE step=20000 stage=joint lr=5e-05
+2026-08-27 17:26:41,520 | INFO | VALID_STEP step=21000 stage=joint epoch=1 ndcg@10=0.010643 recall@10=0.016463 improved=False
+2026-08-27 17:26:41,520 | INFO | LEARNING_RATE step=21000 stage=joint lr=5e-05
+2026-08-27 17:31:42,051 | INFO | VALID_STEP step=22000 stage=joint epoch=1 ndcg@10=0.010894 recall@10=0.016900 improved=True
+2026-08-27 17:31:42,056 | INFO | BEST_CHECKPOINT step=22000 stage=joint ndcg@10=0.010894 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 17:31:42,056 | INFO | LEARNING_RATE step=22000 stage=joint lr=5e-05
+2026-08-27 17:36:43,382 | INFO | VALID_STEP step=23000 stage=joint epoch=1 ndcg@10=0.009917 recall@10=0.015604 improved=False
+2026-08-27 17:36:43,382 | INFO | LEARNING_RATE step=23000 stage=joint lr=5e-05
+2026-08-27 17:38:03,996 | INFO | stage=joint epoch=1 loss=-0.710083 steps=3907 transitions/s=704.32
+2026-08-27 17:41:43,947 | INFO | VALID_STEP step=24000 stage=joint epoch=2 ndcg@10=0.011593 recall@10=0.017634 improved=True
+2026-08-27 17:41:43,952 | INFO | BEST_CHECKPOINT step=24000 stage=joint ndcg@10=0.011593 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 17:41:43,952 | INFO | LEARNING_RATE step=24000 stage=joint lr=5e-05
+2026-08-27 17:46:45,872 | INFO | VALID_STEP step=25000 stage=joint epoch=2 ndcg@10=0.009905 recall@10=0.015670 improved=False
+2026-08-27 17:46:45,872 | INFO | LEARNING_RATE step=25000 stage=joint lr=5e-05
+2026-08-27 17:51:43,321 | INFO | VALID_STEP step=26000 stage=joint epoch=2 ndcg@10=0.008930 recall@10=0.014417 improved=False
+2026-08-27 17:51:43,321 | INFO | LEARNING_RATE step=26000 stage=joint lr=5e-05
+2026-08-27 17:56:43,387 | INFO | VALID_STEP step=27000 stage=joint epoch=2 ndcg@10=0.011048 recall@10=0.017224 improved=False
+2026-08-27 17:56:43,387 | INFO | LEARNING_RATE step=27000 stage=joint lr=5e-05
+2026-08-27 17:57:46,753 | INFO | stage=joint epoch=2 loss=-0.729575 steps=3907 transitions/s=706.45
+2026-08-27 18:01:44,080 | INFO | VALID_STEP step=28000 stage=joint epoch=3 ndcg@10=0.009237 recall@10=0.015015 improved=False
+2026-08-27 18:01:44,080 | INFO | LEARNING_RATE step=28000 stage=joint lr=2.5e-05
+2026-08-27 18:06:45,943 | INFO | VALID_STEP step=29000 stage=joint epoch=3 ndcg@10=0.012331 recall@10=0.018926 improved=True
+2026-08-27 18:06:45,947 | INFO | BEST_CHECKPOINT step=29000 stage=joint ndcg@10=0.012331 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130/best_validation.pt
+2026-08-27 18:06:45,947 | INFO | LEARNING_RATE step=29000 stage=joint lr=2.5e-05
+2026-08-27 18:11:47,682 | INFO | VALID_STEP step=30000 stage=joint epoch=3 ndcg@10=0.010648 recall@10=0.016810 improved=False
+2026-08-27 18:11:47,682 | INFO | LEARNING_RATE step=30000 stage=joint lr=2.5e-05
+2026-08-27 18:16:48,343 | INFO | VALID_STEP step=31000 stage=joint epoch=3 ndcg@10=0.010238 recall@10=0.016341 improved=False
+2026-08-27 18:16:48,343 | INFO | LEARNING_RATE step=31000 stage=joint lr=2.5e-05
+2026-08-27 18:17:34,456 | INFO | stage=joint epoch=3 loss=-0.703629 steps=3907 transitions/s=702.87
+2026-08-27 18:21:48,582 | INFO | VALID_STEP step=32000 stage=joint epoch=4 ndcg@10=0.011658 recall@10=0.018258 improved=False
+2026-08-27 18:21:48,582 | INFO | LEARNING_RATE step=32000 stage=joint lr=2.5e-05
+2026-08-27 18:26:48,513 | INFO | VALID_STEP step=33000 stage=joint epoch=4 ndcg@10=0.010765 recall@10=0.017121 improved=False
+2026-08-27 18:26:48,513 | INFO | LEARNING_RATE step=33000 stage=joint lr=1.25e-05
+2026-08-27 18:31:49,813 | INFO | VALID_STEP step=34000 stage=joint epoch=4 ndcg@10=0.011636 recall@10=0.018318 improved=False
+2026-08-27 18:31:49,813 | INFO | LEARNING_RATE step=34000 stage=joint lr=1.25e-05
+2026-08-27 18:36:50,770 | INFO | VALID_STEP step=35000 stage=joint epoch=4 ndcg@10=0.010914 recall@10=0.017326 improved=False
+2026-08-27 18:36:50,771 | INFO | LEARNING_RATE step=35000 stage=joint lr=1.25e-05
+2026-08-27 18:37:19,792 | INFO | stage=joint epoch=4 loss=-0.676358 steps=3907 transitions/s=707.36
+2026-08-27 18:41:50,024 | INFO | VALID_STEP step=36000 stage=joint epoch=5 ndcg@10=0.011526 recall@10=0.018123 improved=False
+2026-08-27 18:41:50,024 | INFO | LEARNING_RATE step=36000 stage=joint lr=1.25e-05
+2026-08-27 18:46:50,905 | INFO | VALID_STEP step=37000 stage=joint epoch=5 ndcg@10=0.010553 recall@10=0.016936 improved=False
+2026-08-27 18:46:50,905 | INFO | LEARNING_RATE step=37000 stage=joint lr=6.25e-06
+2026-08-27 18:51:51,474 | INFO | VALID_STEP step=38000 stage=joint epoch=5 ndcg@10=0.011449 recall@10=0.018093 improved=False
+2026-08-27 18:51:51,474 | INFO | LEARNING_RATE step=38000 stage=joint lr=6.25e-06
+2026-08-27 18:56:53,021 | INFO | VALID_STEP step=39000 stage=joint epoch=5 ndcg@10=0.011401 recall@10=0.018063 improved=False
+2026-08-27 18:56:53,021 | INFO | LEARNING_RATE step=39000 stage=joint lr=6.25e-06
+2026-08-27 18:57:06,589 | INFO | stage=joint epoch=5 loss=-0.656369 steps=3907 transitions/s=704.83
+2026-08-27 19:01:57,676 | INFO | VALID_STEP step=40000 stage=joint epoch=6 ndcg@10=0.011989 recall@10=0.018896 improved=False
+2026-08-27 19:01:57,676 | INFO | LEARNING_RATE step=40000 stage=joint lr=6.25e-06
+2026-08-27 19:06:57,862 | INFO | VALID_STEP step=41000 stage=joint epoch=6 ndcg@10=0.011658 recall@10=0.018404 improved=False
+2026-08-27 19:06:57,862 | INFO | LEARNING_RATE step=41000 stage=joint lr=3.125e-06
+2026-08-27 19:06:57,863 | INFO | EARLY_STOP step=41000 checks_without_improvement=12 best_step=29000 best_ndcg@10=0.012331
+2026-08-27 19:06:57,863 | INFO | stage=joint epoch=6 loss=-0.651591 steps=1930 transitions/s=699.55
+2026-08-27 19:08:57,927 | INFO | VALID_STEP step=41000 stage=final epoch=0 ndcg@10=0.011658 recall@10=0.018404 improved=False
+2026-08-27 19:08:57,928 | INFO | RESTORE_BEST step=29000 stage=joint ndcg@10=0.012331
+2026-08-27 19:13:00,041 | INFO | VALID_BEST {"ndcg@10": 0.012331406513691995, "ndcg@5": 0.010761442380472906, "recall@10": 0.01892612036020787, "recall@5": 0.014056570091109848, "scores_per_second": 1237224570.6958365, "users_per_second": 2523.0378034097375}
+2026-08-27 19:13:00,042 | INFO | TEST_FINAL {"ndcg@10": 0.014972477835359177, "ndcg@5": 0.013385266460476435, "recall@10": 0.02207331102971318, "recall@5": 0.017140949182127132, "scores_per_second": 1215488419.718685, "users_per_second": 2478.7118726814697}
+2026-08-27 19:13:00,042 | INFO | TARGET_RESULT metric=recall@10 target=>0.150000 actual=0.022073 achieved=False
+2026-08-27 19:14:01,071 | INFO | outputs=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-arts-crafts-and-sewing/20260827_064130

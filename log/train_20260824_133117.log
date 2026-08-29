@@ -1,0 +1,28 @@
+2026-08-24 13:31:17,609 | INFO | run_id=20260824_133117 seed=25252 device=cuda cache_dir=/workspace/C111950020/cache world_size=1
+2026-08-24 13:32:21,134 | INFO | users=9159 items=19450 train_edges=21109
+2026-08-24 13:32:22,141 | INFO | full train interactions per epoch=21109; full test users=9159; catalog items=19450
+2026-08-24 13:32:25,096 | INFO | epoch=1 loss=0.5375 full-catalog valid Recall@10=0.0053 NDCG@10=0.0027 inference=7148.19 users/s
+2026-08-24 13:32:27,710 | INFO | epoch=2 loss=0.2668 full-catalog valid Recall@10=0.0138 NDCG@10=0.0071 inference=7274.08 users/s
+2026-08-24 13:32:30,323 | INFO | epoch=3 loss=0.2146 full-catalog valid Recall@10=0.0136 NDCG@10=0.0065 inference=7267.14 users/s
+2026-08-24 13:32:32,935 | INFO | epoch=4 loss=0.1863 full-catalog valid Recall@10=0.0157 NDCG@10=0.0079 inference=7256.04 users/s
+2026-08-24 13:32:35,589 | INFO | epoch=5 loss=0.1584 full-catalog valid Recall@10=0.0253 NDCG@10=0.0136 inference=7234.11 users/s
+2026-08-24 13:32:38,228 | INFO | epoch=6 loss=0.1238 full-catalog valid Recall@10=0.0193 NDCG@10=0.0100 inference=7256.83 users/s
+2026-08-24 13:32:40,880 | INFO | epoch=7 loss=0.1218 full-catalog valid Recall@10=0.0275 NDCG@10=0.0144 inference=7237.49 users/s
+2026-08-24 13:32:43,487 | INFO | epoch=8 loss=0.1183 full-catalog valid Recall@10=0.0283 NDCG@10=0.0146 inference=7240.59 users/s
+2026-08-24 13:32:46,116 | INFO | epoch=9 loss=0.1013 full-catalog valid Recall@10=0.0445 NDCG@10=0.0246 inference=7263.56 users/s
+2026-08-24 13:32:48,782 | INFO | epoch=10 loss=0.0961 full-catalog valid Recall@10=0.0445 NDCG@10=0.0256 inference=7250.97 users/s
+2026-08-24 13:32:51,432 | INFO | epoch=11 loss=0.0874 full-catalog valid Recall@10=0.0429 NDCG@10=0.0247 inference=7238.92 users/s
+2026-08-24 13:32:54,071 | INFO | epoch=12 loss=0.0895 full-catalog valid Recall@10=0.0428 NDCG@10=0.0234 inference=7243.34 users/s
+2026-08-24 13:32:56,717 | INFO | epoch=13 loss=0.0833 full-catalog valid Recall@10=0.0559 NDCG@10=0.0327 inference=7254.47 users/s
+2026-08-24 13:32:59,369 | INFO | epoch=14 loss=0.0846 full-catalog valid Recall@10=0.0513 NDCG@10=0.0298 inference=7252.11 users/s
+2026-08-24 13:33:02,041 | INFO | epoch=15 loss=0.0878 full-catalog valid Recall@10=0.0548 NDCG@10=0.0318 inference=7226.66 users/s
+2026-08-24 13:33:04,684 | INFO | epoch=16 loss=0.0740 full-catalog valid Recall@10=0.0548 NDCG@10=0.0329 inference=7247.32 users/s
+2026-08-24 13:33:07,355 | INFO | epoch=17 loss=0.0742 full-catalog valid Recall@10=0.0667 NDCG@10=0.0422 inference=7230.56 users/s
+2026-08-24 13:33:10,017 | INFO | epoch=18 loss=0.0704 full-catalog valid Recall@10=0.0647 NDCG@10=0.0417 inference=7228.68 users/s
+2026-08-24 13:33:12,674 | INFO | epoch=19 loss=0.0757 full-catalog valid Recall@10=0.0665 NDCG@10=0.0437 inference=7234.39 users/s
+2026-08-24 13:33:15,321 | INFO | epoch=20 loss=0.0724 full-catalog valid Recall@10=0.0723 NDCG@10=0.0479 inference=7245.01 users/s
+2026-08-24 13:33:16,585 | INFO | TEST full-catalog Recall@10=0.0692 NDCG@10=0.0465
+2026-08-24 13:33:16,585 | INFO | full-catalog inference=7254.93 users/s, 141108437.19 user-item scores/s
+2026-08-24 13:33:16,585 | INFO | GPU memory peak: Mamba encoding allocated=0.0 MiB reserved=0.0 MiB; training allocated=2773.8 MiB reserved=3260.0 MiB; required peak allocated=2773.8 MiB
+2026-08-24 13:33:16,970 | INFO | loss curve: /workspace/C111950020/聯發科/MediaTek_2026_project/fig_outputs/loss_20260824_133117.png
+2026-08-24 13:33:16,970 | INFO | test samples: /workspace/C111950020/聯發科/MediaTek_2026_project/json_outputs/test_samples_20260824_133117.json

@@ -1,0 +1,69 @@
+{
+  "valid": {
+    "recall@5": 0.09938271604938272,
+    "recall@10": 0.1117283950617284,
+    "ndcg@5": 0.09038965672622493,
+    "ndcg@10": 0.0944518616170059,
+    "users_per_second": 2631.694513210312,
+    "scores_per_second": 18374491.091234397
+  },
+  "test": {
+    "recall@5": 0.12469135802469136,
+    "recall@10": 0.13518518518518519,
+    "ndcg@5": 0.11474057244665829,
+    "ndcg@10": 0.11818675818266693,
+    "users_per_second": 2617.0393288185096,
+    "scores_per_second": 18272168.593810834
+  },
+  "training": {
+    "monitor_metric": "ndcg@10",
+    "best_score": 0.0944518616170059,
+    "best_step": 2000,
+    "best_stage": "joint",
+    "global_steps": 2000,
+    "stopped_early": false,
+    "target_recall_at_10": 0.15,
+    "target_achieved": false,
+    "experiment_note": "",
+    "catalog_prior": {
+      "popularity_alpha": 0.0,
+      "transition_beta": 0.0,
+      "source": "train_histories_only"
+    },
+    "validation_history": [
+      {
+        "global_step": 1000,
+        "stage": "joint",
+        "epoch": 8,
+        "recall@5": 0.09876543209876543,
+        "recall@10": 0.10987654320987654,
+        "ndcg@5": 0.08989931536309513,
+        "ndcg@10": 0.09343056708206365,
+        "users_per_second": 2703.9508596685337,
+        "scores_per_second": 18878984.902205702
+      },
+      {
+        "global_step": 2000,
+        "stage": "joint",
+        "epoch": 20,
+        "recall@5": 0.09938271604938272,
+        "recall@10": 0.1117283950617284,
+        "ndcg@5": 0.09038965672622493,
+        "ndcg@10": 0.0944518616170059,
+        "users_per_second": 2663.1418950443344,
+        "scores_per_second": 18594056.711199544
+      },
+      {
+        "global_step": 2000,
+        "stage": "final",
+        "epoch": 0,
+        "recall@5": 0.09938271604938272,
+        "recall@10": 0.1117283950617284,
+        "ndcg@5": 0.09038965672622493,
+        "ndcg@10": 0.0944518616170059,
+        "users_per_second": 2695.612383690553,
+        "scores_per_second": 18820765.66292744
+      }
+    ]
+  }
+}

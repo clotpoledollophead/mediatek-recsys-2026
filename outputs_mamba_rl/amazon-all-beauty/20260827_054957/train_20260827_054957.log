@@ -1,0 +1,46 @@
+2026-08-27 05:49:57,815 | INFO | run_id=20260827_054957 dataset=amazon-all-beauty device=cuda
+2026-08-27 05:49:57,815 | INFO | EXPERIMENT_NOTE 
+2026-08-27 05:49:57,815 | INFO | EXPERIMENT_CONFIG {"batch_size": 128, "cache_dir": "/workspace/C111950020/cache", "candidates": 64, "coordinator_epochs": 2, "coordinator_lr": 0.0002, "data_path": null, "dataset": "amazon-all-beauty", "device": "cuda", "dim": 128, "early_stopping_patience": 12, "entropy_coef": 0.01, "eval_batch_size": 128, "experiment_note": "", "full_catalog_supervised": false, "generate_reasons": true, "item_vector_artifact": null, "joint_lr": 5e-05, "lora_alpha": 16.0, "lora_dropout": 0.05, "lora_rank": 8, "lr_patience": 3, "max_events": null, "max_history": 100, "max_transitions": 500000, "min_rating": 4.0, "min_user_events": 5, "monitor_metric": "ndcg@10", "output_dir": "/workspace/C111950020/\u806f\u767c\u79d1/MediaTek_2026_project/outputs_mamba_rl", "popularity_alpha": 0.0, "reason_count": 20, "reason_max_new_tokens": 40, "resume_checkpoint": null, "rl_epochs": 20, "seed": 25252, "short_window": 10, "skip_mamba": false, "specialist_epochs": 3, "specialist_lr": 0.0002, "specialization_coef": 0.01, "supervised_coef": 0.1, "target_recall_at_10": 0.15, "transition_beta": 0.0, "validate_every_steps": 1000}
+2026-08-27 05:51:01,765 | INFO | users=1620 items=6982 train_interactions=11744
+2026-08-27 05:51:01,766 | INFO | CATALOG_PRIORS popularity_alpha=0.000000 transition_beta=0.000000 source=train_histories_only enabled=False
+2026-08-27 05:58:37,431 | INFO | ITEM_VECTOR_ARTIFACT path=/workspace/C111950020/cache/mamba_multi_agent/amazon-all-beauty_6982_051814cd0dc3.pt fingerprint=051814cd0dc3
+2026-08-27 05:58:37,453 | INFO | agent_parameters={'long': 8321, 'short': 8321, 'coordinator': 7185, 'shared_projection': 327680}
+2026-08-27 05:58:37,565 | INFO | training_transitions=10124
+2026-08-27 05:58:37,566 | INFO | schedule specialist_epochs=3 coordinator_epochs=2 rl_epochs=20 validate_every_steps=1000 monitor=ndcg@10 early_stopping_patience=12
+2026-08-27 05:58:51,149 | INFO | stage=specialists epoch=1 loss=7.977798 steps=80 transitions/s=745.45
+2026-08-27 05:59:04,673 | INFO | stage=specialists epoch=2 loss=7.815011 steps=80 transitions/s=748.78
+2026-08-27 05:59:17,892 | INFO | stage=specialists epoch=3 loss=7.769564 steps=80 transitions/s=766.02
+2026-08-27 05:59:23,267 | INFO | stage=coordinator epoch=1 loss=3.782143 steps=80 transitions/s=1885.00
+2026-08-27 05:59:28,672 | INFO | stage=coordinator epoch=2 loss=3.768504 steps=80 transitions/s=1873.98
+2026-08-27 05:59:42,877 | INFO | stage=joint epoch=1 loss=0.168703 steps=80 transitions/s=712.85
+2026-08-27 05:59:56,719 | INFO | stage=joint epoch=2 loss=0.240786 steps=80 transitions/s=731.55
+2026-08-27 06:00:10,696 | INFO | stage=joint epoch=3 loss=0.230241 steps=80 transitions/s=724.47
+2026-08-27 06:00:24,513 | INFO | stage=joint epoch=4 loss=0.235030 steps=80 transitions/s=732.89
+2026-08-27 06:00:38,532 | INFO | stage=joint epoch=5 loss=0.235489 steps=80 transitions/s=722.28
+2026-08-27 06:00:52,146 | INFO | stage=joint epoch=6 loss=0.231607 steps=80 transitions/s=743.81
+2026-08-27 06:01:06,240 | INFO | stage=joint epoch=7 loss=0.226555 steps=80 transitions/s=718.43
+2026-08-27 06:01:14,018 | INFO | VALID_STEP step=1000 stage=joint epoch=8 ndcg@10=0.093431 recall@10=0.109877 improved=True
+2026-08-27 06:01:14,022 | INFO | BEST_CHECKPOINT step=1000 stage=joint ndcg@10=0.093431 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-all-beauty/20260827_054957/best_validation.pt
+2026-08-27 06:01:14,022 | INFO | LEARNING_RATE step=1000 stage=joint lr=5e-05
+2026-08-27 06:01:20,848 | INFO | stage=joint epoch=8 loss=0.227086 steps=80 transitions/s=722.91
+2026-08-27 06:01:34,660 | INFO | stage=joint epoch=9 loss=0.233969 steps=80 transitions/s=733.11
+2026-08-27 06:01:48,324 | INFO | stage=joint epoch=10 loss=0.234896 steps=80 transitions/s=741.09
+2026-08-27 06:02:02,021 | INFO | stage=joint epoch=11 loss=0.213585 steps=80 transitions/s=739.27
+2026-08-27 06:02:16,245 | INFO | stage=joint epoch=12 loss=0.229720 steps=80 transitions/s=711.91
+2026-08-27 06:02:30,197 | INFO | stage=joint epoch=13 loss=0.232334 steps=80 transitions/s=725.73
+2026-08-27 06:02:44,104 | INFO | stage=joint epoch=14 loss=0.213643 steps=80 transitions/s=728.13
+2026-08-27 06:02:57,912 | INFO | stage=joint epoch=15 loss=0.222650 steps=80 transitions/s=733.35
+2026-08-27 06:03:11,913 | INFO | stage=joint epoch=16 loss=0.233517 steps=80 transitions/s=723.23
+2026-08-27 06:03:25,942 | INFO | stage=joint epoch=17 loss=0.223108 steps=80 transitions/s=721.80
+2026-08-27 06:03:39,811 | INFO | stage=joint epoch=18 loss=0.221938 steps=80 transitions/s=730.11
+2026-08-27 06:03:53,914 | INFO | stage=joint epoch=19 loss=0.212292 steps=80 transitions/s=718.03
+2026-08-27 06:04:08,681 | INFO | VALID_STEP step=2000 stage=joint epoch=20 ndcg@10=0.094452 recall@10=0.111728 improved=True
+2026-08-27 06:04:08,685 | INFO | BEST_CHECKPOINT step=2000 stage=joint ndcg@10=0.094452 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-all-beauty/20260827_054957/best_validation.pt
+2026-08-27 06:04:08,685 | INFO | LEARNING_RATE step=2000 stage=joint lr=5e-05
+2026-08-27 06:04:08,685 | INFO | stage=joint epoch=20 loss=0.231769 steps=80 transitions/s=714.98
+2026-08-27 06:04:09,289 | INFO | VALID_STEP step=2000 stage=final epoch=0 ndcg@10=0.094452 recall@10=0.111728 improved=False
+2026-08-27 06:04:09,290 | INFO | RESTORE_BEST step=2000 stage=joint ndcg@10=0.094452
+2026-08-27 06:04:10,526 | INFO | VALID_BEST {"ndcg@10": 0.0944518616170059, "ndcg@5": 0.09038965672622493, "recall@10": 0.1117283950617284, "recall@5": 0.09938271604938272, "scores_per_second": 18374491.091234397, "users_per_second": 2631.694513210312}
+2026-08-27 06:04:10,527 | INFO | TEST_FINAL {"ndcg@10": 0.11818675818266693, "ndcg@5": 0.11474057244665829, "recall@10": 0.13518518518518519, "recall@5": 0.12469135802469136, "scores_per_second": 18272168.593810834, "users_per_second": 2617.0393288185096}
+2026-08-27 06:04:10,527 | INFO | TARGET_RESULT metric=recall@10 target=>0.150000 actual=0.135185 achieved=False
+2026-08-27 06:05:06,643 | INFO | outputs=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-all-beauty/20260827_054957

@@ -1,0 +1,647 @@
+[
+  {
+    "user_index": 0,
+    "history": [
+      15470,
+      15471,
+      1930,
+      1930
+    ],
+    "target": 2994,
+    "top_items": [
+      10698,
+      7847,
+      4856,
+      7541,
+      9572,
+      9351,
+      11728,
+      2783,
+      4579,
+      2994
+    ],
+    "agent_weights": {
+      "long": 0.497299,
+      "short": 0.502701
+    },
+    "recommendation": {
+      "item_index": 10698,
+      "item_text": "WaterSentinel WSG-3 Refrigerator Replacement Filter: Fits GE MSWF Filters Appliances Get the best crystal clear drinking water; NSF 42, 53, 372 certified to remove chlorine and other contaminants. WQA Gold Seal Certified. From the Manufacturer This premium WaterSentinel replacement refrigerator water filter contains a 0.5 micron coconut shell compressed carbon block which provides tremendous capacity to reduce impurities that may be present in your drinking water. The carbon block has millions of active sites on its surface and within the structure which can absorb impurities like a sponge, and can adsorb and hold other types of impurities on its surface like a magnet. Additionally, this filter can catalytically breakdown other impurities very similar to the way a catalytic converter works in your automobile. These processes ensure that you are getting the cleanest and best tasting water possible. WQA Gold Seal Certified to NSF Standard 42 to ensure compliance with industry safety and structural standards, this filter will reduce sand, silt, sediment, rust, chlorine taste and odor and other contaminants that may be in your water. Proudly manufactured in USA, this high quality economical filter will provide crisp, clear and clean drinking water and ice cubes for you and your family. Filter is backed by the WaterSentinel 90 Day Money back Guarantee",
+      "reason": "is NSF 42, 53, 372 certified to remove chlorine and other contaminants. WQA Gold Seal Certified. From the Manufacturer This WaterSentinel refrigerator water filter is NSF"
+    }
+  },
+  {
+    "user_index": 1,
+    "history": [
+      9803,
+      9803,
+      170,
+      170,
+      1985
+    ],
+    "target": 1985,
+    "top_items": [
+      1985,
+      4977,
+      4584,
+      3721,
+      9712,
+      11991,
+      210,
+      4228,
+      3514,
+      19277
+    ],
+    "agent_weights": {
+      "long": 0.476549,
+      "short": 0.523451
+    },
+    "recommendation": {
+      "item_index": 1985,
+      "item_text": "NISPIRA Refrigerator Air Filter Compatible with LG LT120F ADQ73214404, 3 Packs Tools & Home Improvement Activated charcoal block air filter compatible with LG electronic refrigerator Compared to LG part LT120F It's compatible with LG and Kenmore Refrigerator below LFX31925ST, LFX31925SW, LFX31925SB LFX25991ST LFX31945ST LFX329345ST LFX33975ST LFX29927ST, LFX29927SW, LFX29927SB LFX29945ST LFX31935ST LMX31985ST LMX30995ST LFX31995ST LSC22991ST It removes unfavorable odor inside the refrigerator. Individual packing. 3 filters included. 100% customer satisfaction guaranteed. Quality meets or exceeds leading national brand",
+      "reason": "s, lmxs30776s, lmxs30776s, lmxs30776s, lmxs30776s, lmxs30776s, lmxs"
+    }
+  },
+  {
+    "user_index": 2,
+    "history": [
+      5147,
+      16167,
+      5148,
+      16168,
+      9919,
+      10959,
+      5377
+    ],
+    "target": 4085,
+    "top_items": [
+      8927,
+      13474,
+      5134,
+      5135,
+      2790,
+      11087,
+      1694,
+      10713,
+      565,
+      14305
+    ],
+    "agent_weights": {
+      "long": 0.427337,
+      "short": 0.572663
+    },
+    "recommendation": {
+      "item_index": 8927,
+      "item_text": "GE WR72X10247 Genuine OEM Left Drawer Glide (White) for GE Refrigerators Appliances The GE Appliances WR72X10247 Left Drawer Glide is a genuine OEM (Original Equipment Manufacturer) part designed and engineered to exact specifications Replacement GE Appliances Refrigerator Left Drawer Glide in color of White GE Appliances WR72X10247 Refrigerator Left Drawer Glide with approximate measurements of L: 16.25\" x W: 1.25\" x H: 1.5\" High quality GE Appliances OEM WR72X10247 Refrigerator Left Drawer Glide is manufactured with premium materials for durability and exact fit, be sure to follow instructions in owners manual when installing this part Repair your appliance with confidence when you choose Genuine GE Appliances Parts & Accessories Product Description This high quality Genuine OEM GE Appliances Left Drawer Glide (WR72X10247) supports the ice container as the ice container slides in and out . The White Left Drawer Glide has approximate measurments of L:16.25\" x W:1.25 x H:1.5\". Please be aware that it is recommended to disconnect the appliance from all utilities prior to installation of the Left Drawer Glide. From the Manufacturer This is a Genuine Replacement Part,The Model Number and Name for The Following Item: General Electric (GENF0) WR72X10247 Refrigerator Drawer Glide",
+      "reason": "07 Works with the following model: Frigidaire 30-2761-23-07 Works with the following model: Frigidaire 30-2761-23-07 Works with the"
+    }
+  },
+  {
+    "user_index": 3,
+    "history": [
+      10408,
+      4667,
+      517,
+      8,
+      5444,
+      1748
+    ],
+    "target": 311,
+    "top_items": [
+      16446,
+      4522,
+      304,
+      15435,
+      395,
+      808,
+      4335,
+      4537,
+      547,
+      559
+    ],
+    "agent_weights": {
+      "long": 0.485821,
+      "short": 0.514179
+    },
+    "recommendation": {
+      "item_index": 16446,
+      "item_text": "8 Pack Reusable K Cups for Keurig 2.0 and 1.0 Brewers. K Cup Reusable, Keurig Filter, Reusable Coffee Filter Amazon Home",
+      "reason": "ers. | Keurig K-Cup Reusable K-Cup Reusable K-Cup Reusable K-Cup Reusable K-Cup Reusable K-Cup"
+    }
+  },
+  {
+    "user_index": 4,
+    "history": [
+      17641,
+      17642,
+      1485,
+      3063
+    ],
+    "target": 11605,
+    "top_items": [
+      1572,
+      5239,
+      1369,
+      1602,
+      9252,
+      15678,
+      3162,
+      7238,
+      13681,
+      452
+    ],
+    "agent_weights": {
+      "long": 0.621196,
+      "short": 0.378804
+    },
+    "recommendation": {
+      "item_index": 1572,
+      "item_text": "[Pack Of 2] 8577274 Dryer Thermistor Replacement part by BlueStars - Easy to Install - Exact Fit for Whirlpool Kenmore KitchenAid Dryers - Replaces 3976615 AP3919451 WP8577274 PS993287 3390292 Tools & Home Improvement ✅ MODEL NUMBER: 8577274 Dryer Thermistor - PACK OF 2. ✅ PREMIUM QUALITY: The replacement part is made from durable high-quality material and well-tested by the manufacturer - Meets OEM standards - Ensure long-lasting and effective performance. This part fixes the following symptoms: No heat or not enough heat | Will not start | Shuts off too soon | Too hot. ✅ HIGH COMPATIBILITY: It is made exactly fit for most top name brands (Whirlpool, Kenmore, Maytag, KitchenAid, Amana, Inglis, Crosley), and replaces part numbers: 3390292, 3406294, 3976615, 772546, WP8577274, WP8577274VP, PS11746740, AP3919451, PS993287. ✅ FIT MODELS: [Kenmore] 110.6007299, 110.6093699, 110.7095299, 110.C85089400, 110.C87576601, 110.C87561601, 11060884990, 11060992990, 11062084101, 11062994102, etc. [Whirlpool] 3LCGD9100WQ3, 4GWED5500YW1, 7MGGW9200MW3, 7MGGX9868JQ1, 7MMGD0600TB1, 7MMGDB855EC0, 7MMGDX600BW0, 7MWGD5600BW0, 7MWGD7000EW2, etc. ✅ 𝟏𝟎𝟎% 𝐋𝐈𝐅𝐄𝐓𝐈𝐌𝐄 𝐖𝐀𝐑𝐑𝐀𝐍𝐓𝐘: Customer satisfaction is our priority. If for any reason you're not completely satisfied, we will compensate you and offer extra benefits to ensure your rights. Buy with confidence!",
+      "reason": "let & more ✔279838 Dryer Heating Element Parts Compatible with whirlpool kenmore roper amana maytag bravos estate cabriolet & more ✔"
+    }
+  },
+  {
+    "user_index": 5,
+    "history": [
+      1413,
+      1414,
+      1415,
+      1416
+    ],
+    "target": 1417,
+    "top_items": [
+      5121,
+      6801,
+      18925,
+      6241,
+      13825,
+      2178,
+      13858,
+      19657,
+      10563,
+      8577
+    ],
+    "agent_weights": {
+      "long": 0.538073,
+      "short": 0.461927
+    },
+    "recommendation": {
+      "item_index": 5121,
+      "item_text": "AMI Appliances 1 1 1 1 1 1",
+      "reason": "door-striker-replacement-for-frigidaire-washer-13450565-131763310-washer-door-striker-replacement-for-"
+    }
+  },
+  {
+    "user_index": 6,
+    "history": [
+      2819,
+      58,
+      16,
+      400,
+      863,
+      16,
+      16,
+      1043,
+      863
+    ],
+    "target": 4776,
+    "top_items": [
+      13228,
+      413,
+      1658,
+      798,
+      3804,
+      5045,
+      3810,
+      9390,
+      438,
+      5044
+    ],
+    "agent_weights": {
+      "long": 0.476443,
+      "short": 0.523557
+    },
+    "recommendation": {
+      "item_index": 13228,
+      "item_text": "Clear Choice Taste Filter Replacement for Samsung DA29-00003G DA97-06317A Refrigerator Water Filter Compatible with DA97-06317A, NSF/ANSI 42 Certified, Box of 3, Made in the USA Appliances NSF/ANSI 42 Water Filter Replacement: The Clear Choice CLCH103 water filter replacement is tested and certified by IAPMO against NSF/ANSI 42 standard to reduce chlorine, taste, odor and particulates creating clean, clearer, healthy, better tasting water for drinking and making beverages for your whole family to enjoy Quality Refrigerator Water Filter Materials And Components: Proudly Made in the USA. The Clear Choice CLCH103 refrigerator water filter replacement are produced using top-quality filter materials and components tested and certified to assure you always enjoy clean and refreshing drinking water and beverage. On top of the quality, the Clear Choice CLCH103 water filter is a cost-effective replacement for your OEM factory original water filter Compatible With Popular Refrigerator Manufacturer/Model: Clear Choice CLCH103 filters is a direct replacement water filter for refrigerators by Samsung for popular models such as RF268 RFG298 RM257 RS265 RSG257. Clear Choice water filters give you more value for your money bridging the gap between quality and affordability. So if you’re looking to get the most bang for your buck replacement water filter; do it with a Clear Choice CLCH103 Wide Array OEM/Aftermarket Water Filter Compatibility: Clear Choice CLCH103 is compatible with DA29-00003G, DA97-06317A DA29-00003A DA29-00003 OEM factory style refrigerator water filter. It is also compatible and a direct replacement for aftermarket refrigerator water filter such as WF289 PS1012513 PS2123057 PS2507074 PS2509506 EFF-6011A SGF-DSB30 TADA29-000038 TADA29-00003A TADA29-00003B Easy Water Filter Selection As Direct Replacement To OEM/Aftermarket Fridge Filter: Clear Choice offers a wide selection of replacement water filter compatible with your current refrigerator whether you are looking to replace your OEM factory style water filter or aftermarket water filter. Rest assured you are getting a high quality water filter that is cost-effective and economical replacement. Clear Choice CLCH103 comes in Single or Multi-pack to fit your budget",
+      "reason": ". No mess. No more K-Cups. No more waste. No more expensive coffee. No more headaches. No more headaches. No more headaches. No more headaches. No more headaches."
+    }
+  },
+  {
+    "user_index": 7,
+    "history": [
+      2202,
+      820,
+      400,
+      48
+    ],
+    "target": 7674,
+    "top_items": [
+      4452,
+      16,
+      964,
+      2842,
+      1447,
+      15967,
+      6919,
+      1108,
+      14611,
+      6051
+    ],
+    "agent_weights": {
+      "long": 0.482505,
+      "short": 0.517495
+    },
+    "recommendation": {
+      "item_index": 4452,
+      "item_text": "EZ-Carafe Disposable Paper Filters by Perfect Pod, 1-Pack (30 Filters) Amazon Home Allows the use of any coffee in your Keurig 2.0 Carafe System EZ-Carafe Filters remove oils and sediments No more coffee grounds in your freshly made coffee Saves up to 80% over pre-filled Carafe capsules Must be used with EZ-Carafe (Not used for EZ-Cup)",
+      "reason": "THE FLAVOR OF YOUR FAVORITE COFFEE: The K-Cup Pod Coffee Filter System is designed to brew the perfect cup of coffee every time. The K-C"
+    }
+  },
+  {
+    "user_index": 8,
+    "history": [
+      12697,
+      1803,
+      1612,
+      2436
+    ],
+    "target": 12698,
+    "top_items": [
+      4987,
+      15258,
+      1008,
+      10323,
+      16776,
+      2754,
+      2605,
+      13572,
+      10565,
+      15450
+    ],
+    "agent_weights": {
+      "long": 0.593374,
+      "short": 0.406626
+    },
+    "recommendation": {
+      "item_index": 4987,
+      "item_text": "[New] 2198202 Cold Control Thermostat W10822278 Defrost Timer W10225581 Bimetal Thermostat Refrigerator Defrost Complete Kit Replacement by Blue Stars – Exact Fit for Whirlpool Kenmore Refrigerators Tools & Home Improvement 🛑 IMPORTANT NOTE: Please check the model number carefully before ordering. You can send us your fridge model number, we can help you confirm if it fits or not. ✅ FULL KIT SET: Includes 1 x 2198202 Refrigerator Cold Control Thermostat, 1 x W10822278 Refrigerator Defrost Timer, 1 x W10225581 Refrigerator Bimetal Defrost Thermostat - All Brand New. ✅ JUST WHAT YOU NEED: Solve your refrigerator defrosting problem forever with this COMPLETE kit which fits your fridge like a charm. This kit fixes the following symptoms: Will not start | Fridge too warm | Freezer section too warm | Fridge too cold | Freezer not defrosting | Leaking. ✅ EASY TO INSTALL: It is made exactly fit for most top name brands (Whirlpool, Kenmore, KitchenAid, Maytag, Amana, Roper, Estate, Crosley, Inglis, Jenn-Air, Magic Chef). ► 2198202 replaces part numbers: 1110552, 1115242, 1115243, 1115244, 1115245, 1129437, 2161283, 2161284, 2169112, 2169113, 2198201, WP2198202, 99989726, WP2198202VP. ► W10822278 replaces part numbers: PS11723171, 945514, 482493; W10225581, etc. ► W10225581 replaces part numbers: WPW10225581, PS11750673, 2149849, etc. ✅ PREMIUM QUALITY: The replacement parts are made from durable high-quality material and well-tested by the manufacturer - Meets OEM standards - Ensure long-lasting and effective performance. ✅ 𝟏𝟎𝟎% 𝐋𝐈𝐅𝐄𝐓𝐈𝐌𝐄 𝐖𝐀𝐑𝐑𝐀𝐍𝐓𝐘: Customer satisfaction is our priority. If for any reason you're not completely satisfied, we will compensate you and offer extra benefits to ensure your rights. Buy with confidence!",
+      "reason": "happy to help. Please contact us at 1-800-944-5100.\n\nThis is a replacement Pan Slide for Whirlpool, Kenmore, Sears Refrigerator"
+    }
+  },
+  {
+    "user_index": 9,
+    "history": [
+      3074,
+      3075,
+      3076,
+      3077
+    ],
+    "target": 3078,
+    "top_items": [
+      5905,
+      11466,
+      17714,
+      10662,
+      8591,
+      17396,
+      19799,
+      2985,
+      19664,
+      10338
+    ],
+    "agent_weights": {
+      "long": 0.593491,
+      "short": 0.406509
+    },
+    "recommendation": {
+      "item_index": 5905,
+      "item_text": "Ultra Durable W10508950 Dishwasher Stop Track Replacement Part by BlueStars - For Whirlpool Kenmore Dishwashers - Replaces W10199682 WPW10508950 8562015 2684662 AP6022472 PS11755805 - PACK OF 2 Tools & Home Improvement ✅ 𝟏𝟎𝟎% 𝐋𝐈𝐅𝐄𝐓𝐈𝐌𝐄 𝐖𝐀𝐑𝐑𝐀𝐍𝐓𝐘: Customer satisfaction is our priority. If for any reason you're not completely satisfied, we will compensate you and offer extra benefits to ensure your rights. Buy with confidence! ✅ MODEL NUMBER: W10508950 Dishwasher Stop Track - PACK OF 2. ✅ EASY TO INSTALL: It is made exactly fit for most top name brands (Kenmore, Whirlpool, Maytag, Amana, KitchenAid) and replaces part numbers: WPW10508950, W10199682, 8562015, W10508950, 2684662, AP6022472, PS11755805, EAP11755805, PD00004770. ✅ FIT MODELS: DU1245XTSB0, DU1245XTSQ0, DU1248XTSB0, DU1248XTSS0, ADB1400PYW2, ADB1400PYB2, 7GU3600XTSY1, GU2548XTPQ3, GU2548XTPS3, GU2548XTPS1, GU2548XTPQ1, GU2800XTVS2, GU2800XTVS3, GU2800XTVQ2, GU2800XTVQ3, GU2800XTVY2, GU2800XTVY3, GU2800XTVB3, GU2800XTVT3, GU2800XTVB2, GU2548XTPS7, WDT910SSYW1, WDT910SAYE2, WDT910SAYM2, WDT910SAYH2, WDT910SSYB2, WDT910SSYM2, WDT910SSYW2, GU3600XTVY3, GU3600XTVY2, GU3600XTVY4, GU3600XTVY1, IUD7500BS1, IUD7500BS0, IUD8500BX0, etc ✅ PREMIUM QUALITY: The replacement part is made from durable high quality material and well-tested by the manufacturer - Meets OEM standards - Ensure long-lasting and effective performance.",
+      "reason": "YM0,WDL785SAYM1,WDL785SAYM2,WDL785SAYM3,WDL785SAYM4,WDL785SAYM5,WDL"
+    }
+  },
+  {
+    "user_index": 10,
+    "history": [
+      14278,
+      5147,
+      818,
+      14279
+    ],
+    "target": 1833,
+    "top_items": [
+      16128,
+      4403,
+      5032,
+      15889,
+      5965,
+      16161,
+      17615,
+      13061,
+      8311,
+      12962
+    ],
+    "agent_weights": {
+      "long": 0.480433,
+      "short": 0.519567
+    },
+    "recommendation": {
+      "item_index": 16128,
+      "item_text": "UPGRADED Lifetime Appliance 240443384 Crisper Glass Inset Compatible with Frigidaire Refrigerator - Glass only for 241969501 Appliances ✅ Part Numbers: 240443384, AP4393449, 1512548, AH2361232, EA2361232, PS2361232 ✅ Ultra Durable, non-OEM Replacement Crisper Glass Inset Cover Compatible with Frigidaire Refrigerator ✅ Premium Quality: We utilize premium, highly durable materials guaranteed to exceed OEM specifications ✅ Size: 16-1/8\" x 16-3/4\" ✅ *** NOTE ***: This is for the glass only and this is for the 3rd from the bottom crisper cover. If you need the responding cover it is 241969501 instead.",
+      "reason": "ator Bin for Electrolux, White Refrigerator Bin for Electrolux, White Refrigerator Bin for Electrolux, White Refrigerator Bin for Electrolux,"
+    }
+  },
+  {
+    "user_index": 11,
+    "history": [
+      11,
+      1027,
+      740,
+      7299
+    ],
+    "target": 7300,
+    "top_items": [
+      1809,
+      707,
+      659,
+      11951,
+      11939,
+      7726,
+      17576,
+      10751,
+      2621,
+      849
+    ],
+    "agent_weights": {
+      "long": 0.474525,
+      "short": 0.525475
+    },
+    "recommendation": {
+      "item_index": 1809,
+      "item_text": "Hario Paper Coffee Filter Misarashi for 02 Dripper: 2-Pack Amazon Home filter coffee dripper",
+      "reason": "). Step 2: Place the funnel in the bottom portion of the coffeemaker, with 3 layers on the groove side. The groove is an air vent (and also the pouring spout). Step"
+    }
+  },
+  {
+    "user_index": 12,
+    "history": [
+      444,
+      11855,
+      9294,
+      4874
+    ],
+    "target": 4844,
+    "top_items": [
+      6431,
+      8076,
+      9892,
+      12928,
+      7479,
+      2032,
+      15250,
+      9995,
+      7520,
+      18065
+    ],
+    "agent_weights": {
+      "long": 0.360039,
+      "short": 0.639961
+    },
+    "recommendation": {
+      "item_index": 6431,
+      "item_text": "KAZE APPLIANCE Ultra Slim Profile Kitchen Range Hood (36 inch, white) Tools & Home Improvement 36 inch width Under Cabinet Range Hood Slim profile, only 3.5 inch thick. Top vent with 6 inch duct adapter with backdraft damper Powerful 760 CFM Dual Speed Twin Motor @ 1650 RPM. 2-speed rocker switch control for each left and r Comes complete with 2 rear oil cups, 2 under grille oil dishes and safety aluminum grille CSA certified. 5 years parts warranty against manufacturing defect Kaze Appliance K202 Ultra Slim Profile Under Cabinet Range Hood Model No: K202 Equipped with powerful 760 CFM dual speed twin motor, the K202SS provides best in class airflow to dissipate smoke and odor from your kitchen. Modern design with 3. 5 inch ultra slim thickness. 2-speed rocker switch control for left and right motor. Comes complete with 2 rear oil collecting cups, 2 under grille oil dishes and safely aluminum grille. Includes 6 inch duct adapter with backdraft damper. Top vent only. 5 year parts against manufacture defects. Dimension: 36 inch width x 20. 25 inch depth x 3. 5 inch height. Noise: 2. 3 Sones (Low speed) 4. 3 Sones (High Speed). Voltage: 120V/60Hz. Include 40W bulb.",
+      "reason": "as a perfect solution for your kitchen. The Ductless Range Hood Insert and Incandescent Light is a great way to improve your kitchen ventilation and lighting. The Ductless Range Hood Insert and"
+    }
+  },
+  {
+    "user_index": 13,
+    "history": [
+      1043,
+      12182,
+      15064,
+      2411,
+      3655
+    ],
+    "target": 15065,
+    "top_items": [
+      11412,
+      1974,
+      733,
+      8044,
+      9600,
+      1129,
+      3391,
+      994,
+      14477,
+      8081
+    ],
+    "agent_weights": {
+      "long": 0.416737,
+      "short": 0.583263
+    },
+    "recommendation": {
+      "item_index": 11412,
+      "item_text": "ZEAYEA 100 Pack Aluminum Foil Stove Burner Covers, 8.5\" Square Disposable Gas Burner Liner, Gas Range Protector Bibs for keep Gas Range Clean Amazon Home Value Package: This package includes 100 pcs stove burner covers. Size: 8.5\" L x 8.5\" W, fits most kitchen range. Reduce Cleaning Work: Use these stove burner covers to protect your gas range and reduce kitchen cleaning so as to have more spare time. Widely Use: Besides protecting gas stove, you can tailor it according to the size you need to protect other cooker stove. High Quality Material: These stove burner covers are made of heavy duty aluminum foil, design with square shape to protect your stove better. Disposable: These gas stove liners are disposable, but they can also be used many times. You can just wipe with a damp cloth when it has little grease, or remove it if you want to replace.",
+      "reason": "���𝐔𝐑𝐈𝐆 𝐌𝐀𝐂𝐇𝐈"
+    }
+  },
+  {
+    "user_index": 14,
+    "history": [
+      2476,
+      402,
+      13847,
+      13848
+    ],
+    "target": 3100,
+    "top_items": [
+      87,
+      16997,
+      2424,
+      3216,
+      14955,
+      6283,
+      13340,
+      803,
+      10891,
+      6459
+    ],
+    "agent_weights": {
+      "long": 0.463292,
+      "short": 0.536708
+    },
+    "recommendation": {
+      "item_index": 87,
+      "item_text": "Kenmore Elite 51773 28 cu. ft. Side-by-Side Refrigerator with Accela Ice Technology in Stainless Steel Appliances 28 cubic foot capacity with Genius Cool features a linear compressor and dual evaporators that create ideal temperatures in both the refrigerator and freezer. SmartSense Temperature Management senses shifts in temperature and adjusts for optimal cooling. Accela Ice feature boosts ice production for 24 hours so there's plenty of ice for parties Hands-free dispensing is NSF certified to remove 99.9% of contaminants. Refrigerator shelf material: glass, handle material: metal, freezer shelf material: glass, door finish: smooth CleanFlow Air Filtration keeps your fridge smelling fresh and clean and is 15 times more effective than baking soda Item dimensions are length 35.13 by width 35.5 by height 68.88 inches. Measure the available space to ensure the item will fit. Get all the space you need with this Kenmore Side-by-Side Refrigerator. With 28 cubic feet of capacity and features like the SpaceSaver Ice System that has freed up to 30% more space in the already larger freezer compartment you can be sure that you will have the room to stock up on items for the entire family. This unit also includes a premium water and ice dispensing system that allows you to create your own personal setting and keep refilling this preset amount with Favorite Fill. And, enjoy the beauty of hands-free water dispensing with Measured Fill, which dispenses water in your choice of ounces, cups or liters.",
+      "reason": ". ✅ FULL KIT SET: Includes 4 agitator directional cogs, medium length cam, cap seal, washer for the agitator bolt and thrust washer."
+    }
+  },
+  {
+    "user_index": 15,
+    "history": [
+      1916,
+      4501,
+      6025,
+      4074,
+      4558
+    ],
+    "target": 545,
+    "top_items": [
+      15007,
+      9531,
+      4151,
+      4559,
+      5932,
+      2627,
+      16390,
+      15232,
+      3941,
+      3676
+    ],
+    "agent_weights": {
+      "long": 0.561696,
+      "short": 0.438304
+    },
+    "recommendation": {
+      "item_index": 15007,
+      "item_text": "Supco WV10032 Water Valve Replacement Tools & Home Improvement Supco WV10032 Water Valve Replacement Fits various ge models WV10032 This is a GE replacement part Part Number WR57X10032 Supco WV10032 Water Valve Replacement",
+      "reason": "and 3/8\" water lines; It's made of high quality PVC plastic and is easy to use; It's easy to use; Simply insert the end of the tube into the dispenser"
+    }
+  },
+  {
+    "user_index": 16,
+    "history": [
+      1383,
+      1383,
+      1383,
+      1383,
+      1383
+    ],
+    "target": 1383,
+    "top_items": [
+      1383,
+      3511,
+      864,
+      4584,
+      4890,
+      9176,
+      294,
+      1538,
+      1658,
+      413
+    ],
+    "agent_weights": {
+      "long": 0.481957,
+      "short": 0.518043
+    },
+    "recommendation": {
+      "item_index": 1383,
+      "item_text": "Waterspecialist DA29-00020B Refrigerator Water Filter, Replacement for Samsung DA29-00020A/B, HAF-CIN/EXP, DA29-00020B-1, RF25HMEDBSR, RF28HMEDBSR, RS25J500DSR&More Models, 3 Carbon Filters Amazon Home Note: This product is round, not square. Replacement for DA29-00020B (HAF-CIN), not compatible with DA97-17376B (HAF-QIN). Replacement for models: Samsung DA29-00020B, DA29-00020A, HAF-CIN, HAF-CIN-EXP, HAF-CINEXP, HAFCIN, 04609101000, 09101, 46-9101, DA-97-08006A, DA97-08006A/B, DA29-00019A, DA2900020A, RF28HMEDBSR, RFG298HDRS, RS25J50, RF263TEAES, RF4287HARS, RS25J500DSR, RS25J500DWW, RF28HFEDTWW, RF26HFENDWW, RF26HFENDBC, RS265TDRS, RS261MDWP, RS261MDBP, RS263TDBP, RS265TDBP. Replacement for multiple models: WDS-F27, CF7, AQF-FF27, WD-F27, WDP-F27, MB-F27, FL-RF27, RWF0700A, GF-20B, PL-200, CWMF021, FIN-7, R-9101, APF-0300, WF294 The Waterspecialist refrigerator water filter features filtration performance is comparable to the original brand. It is also certified by authority NSF 42 and 372. Far different from generic brand, Waterspecialist only adopts 100% superior coconut shell carbon block to improve taste and odor. Great filtration: Waterspecialist refrigerator filters can reduce many harmful substances in water including chlorine, taste and odor. This has been tested and proven by an independent third-party laboratory. Premium filter material: Waterspecialist selected BPA-free and food-grade filter housing that passed NSF 372 certification for lead-free filtration. We also adopt 100% natural coconut shell carbon block that contains larger surface area and more micropores than inferior carbon block. Thus, the filter cartridge can efficiently reduce chlorine, bad taste and odor. Perfect fit: Waterspecialist combines precision measurement technology to produce 100% fit refrigerator filters with exquisite engineering designs, unlike inferior replacement filters that can cause water leakage issues. Also, Waterspecialist saves you time and hassle by offering tool-free refrigerator filter replacements. Fresh-tasting water: The 100% natural coconut shell carbon block absorbs more impurities than low-priced and mixed carbon block. The Waterspecialist refrigerator filter provides you a unique filtration experience. Food-grade materials: We selected BPA-free and food-grade filter housing that passed NSF 372 certification for lead-free filtration. Waterspecialist is here to protect your water safety. Monthly install stickers: Expired replacement filters might cause an accumulation of something and only achieve low-standard filtration performance. Therefore, Waterspecialist filters come with date labels that remind you to change it on time. Besides, the filter life is 6 months or 300 gallons (varies based on the water condition).",
+      "reason": "-CIN, RFG-CIN-EXP, RF25HMEDBSR, RF25HMEDBSR-1, RF25HMEDBSR-2, RF25H"
+    }
+  },
+  {
+    "user_index": 17,
+    "history": [
+      1360,
+      15024,
+      1717,
+      20018
+    ],
+    "target": 2822,
+    "top_items": [
+      19783,
+      4487,
+      9340,
+      16354,
+      1482,
+      6821,
+      14917,
+      11712,
+      15530,
+      5892
+    ],
+    "agent_weights": {
+      "long": 0.60288,
+      "short": 0.39712
+    },
+    "recommendation": {
+      "item_index": 19783,
+      "item_text": "Whirlpool 279827 Dryer Drive Motor, White Genuine Whirlpool replacement motor for dryers Compatible with a variety of dryer models Part number 279827 Follow instructions for installation Ensure part is compatible with your appliance before ordering",
+      "reason": "assembly S97012248. This Broan replacement fan motor assembly is designed to be used in the 40000 Series Range Hoods. From the Manufacturer Genuine Broan fan Motor assembly S"
+    }
+  },
+  {
+    "user_index": 18,
+    "history": [
+      1901,
+      389,
+      1465,
+      9240,
+      9241,
+      2653,
+      9242,
+      9243,
+      2694,
+      4671,
+      4074,
+      6266,
+      536,
+      1043,
+      9244
+    ],
+    "target": 9245,
+    "top_items": [
+      7631,
+      9139,
+      19489,
+      9141,
+      13808,
+      420,
+      20501,
+      17124,
+      17016,
+      6215
+    ],
+    "agent_weights": {
+      "long": 0.552509,
+      "short": 0.44749
+    },
+    "recommendation": {
+      "item_index": 7631,
+      "item_text": "GE MXRC Refrigerator Water Filter Tools & Home Improvement This is an O.E.M. Authorized part This is an authorized aftermarket product Fits with various MXRC brand models This GE SmartWater MXRC Filter reduces chlorine taste and odor, sediment, lead, cysts, and turbidity in your drinking water and ice The GE MXRC SmartWater refrigerator filter also retains beneficial fluoride The GE SmartWater MXRC Replacement Filter Cartridge fits GE, Hotpoint, and Kenmore refrigerators with a round metal canister filter The GE MXRC water filter is NSF certified to ensure consumers they are drinking clean, safe water The GE MXRC replaces the GE FXRC Water Filter ONLY for GE Monogram Refrigerators Product Description This is an O.E.M. Authorized part . This is an authorized aftermarket product. Fits with various MXRC brand models. From the Manufacturer The GE MXRC SmartWater Refrigerator Water Filter fits GE, Hotpoint, and Kenmore refrigerators with a round metal canister filter, typically mounted inside the refrigerator - above the top shelf. Capacity: 300 Gallons Operating Temperature: 33-100 Degrees Fahrenheit Filter Life: 6 months Actual Size: 5-Inches (length) x 3-1/8-Inches (diameter) GE Part Number: MXRC (SmartWater).The GE MXRC replaces the GE FXRC Water Filter ONLY for GE Monogram Refrigerators. If you have a GE FXRC in a different type of refrigerator or if you have a GE FXRT water filter, you need the MWF water filter. The MWF filter requires you to purchase the Adapter that can be reused on subsequent filter changes.",
+      "reason": "Manufacturer General Electric WE4X448 Heat Sensor Appliances Manufacturer Model WE4X448 Genuine Replacement Part General Electric item Country of Origin: United States Product Description This is a"
+    }
+  },
+  {
+    "user_index": 19,
+    "history": [
+      17944,
+      14924,
+      17945,
+      3949
+    ],
+    "target": 10878,
+    "top_items": [
+      1138,
+      775,
+      7242,
+      92,
+      6689,
+      4022,
+      4035,
+      5639,
+      17014,
+      11110
+    ],
+    "agent_weights": {
+      "long": 0.433442,
+      "short": 0.566558
+    },
+    "recommendation": {
+      "item_index": 1138,
+      "item_text": "Deflecto Easy Connecting Dryer Vent Hook Up Kit, Flexible Semi-Rigid Aluminum Duct, 4\" x 8' (HUPK8WA/4) Tools & Home Improvement Easy Connecting Dryer Vent Hook Up Kit includes 2 Hooker-Upper protectors, 1 semi-rigid aluminum 8’ long duct and 1 gasket Duct twists into Hooker-Upper protectors and slides over dryer vent and outlet pipe; No clamps, tools or tape necessary Hooker-Upper also protects the duct from being smashed behind dryer, which helps prevent unsafe dryer operation and longer drying times Kit contains 8’ long aluminum semi-rigid, flexible duct that allows quick, easy installation Gasket (included) may be needed for a proper fit on some dryers Product Description Make dryer vent installation quick and easy while protecting the duct with our Easy Connecting Dryer Vent Hook Up Kit. 1 semi-rigid aluminum duct (8’ long) twists into the white polypropylene Hooker-Upper attachments, which slide into place over the dryer vent and outlet pipe. No clamps, tools or tape are needed. Some dryers require the included gasket for a proper fit. The Hooker-Upper protectors are designed to prevent the duct from being smashed behind the dryer, which helps prevent unsafe dryer operation and longer dryer times. Deflecto was founded on innovative, problem solving products. For over a half century, we have built a tradition of discovering and meeting needs with invention and dependable manufacturing. Today, Deflecto is the world’s largest chair mat, bicycle reflector and dryer venting manufacturer and a global leader in sign and literature holders, office workspace accessories and other air distribution products. From the Manufacturer Deflecto Hupk8wa/4 Easy Connecting Dryer Vent Hook-up Kit;",
+      "reason": "318, EAP3579318, EAP3579318, EAP3579318, EAP3579318, EAP3579318, EAP3579318, EAP"
+    }
+  }
+]

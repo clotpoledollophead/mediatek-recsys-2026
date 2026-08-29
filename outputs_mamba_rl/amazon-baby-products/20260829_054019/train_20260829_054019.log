@@ -1,0 +1,170 @@
+2026-08-29 05:40:19,702 | INFO | run_id=20260829_054019 dataset=amazon-baby-products device=cuda
+2026-08-29 05:40:19,702 | INFO | EXPERIMENT_NOTE 
+2026-08-29 05:40:19,703 | INFO | EXPERIMENT_CONFIG {"batch_size": 128, "cache_dir": "/workspace/C111950020/cache", "candidates": 64, "coordinator_epochs": 2, "coordinator_lr": 0.0002, "data_path": null, "dataset": "amazon-baby-products", "device": "cuda", "dim": 128, "early_stopping_patience": 12, "entropy_coef": 0.01, "eval_batch_size": 128, "experiment_note": "", "full_catalog_supervised": false, "generate_reasons": true, "item_vector_artifact": null, "joint_lr": 5e-05, "lora_alpha": 16.0, "lora_dropout": 0.05, "lora_rank": 8, "lr_patience": 3, "max_events": null, "max_history": 100, "max_transitions": 500000, "min_rating": 4.0, "min_user_events": 5, "monitor_metric": "ndcg@10", "output_dir": "/workspace/C111950020/\u806f\u767c\u79d1/MediaTek_2026_project/outputs_mamba_rl", "popularity_alpha": 0.0, "reason_count": 20, "reason_max_new_tokens": 40, "resume_checkpoint": null, "rl_epochs": 20, "seed": 25252, "short_window": 10, "skip_mamba": false, "specialist_epochs": 3, "specialist_lr": 0.0002, "specialization_coef": 0.01, "supervised_coef": 0.1, "target_recall_at_10": 0.15, "transition_beta": 0.0, "validate_every_steps": 1000}
+2026-08-29 05:50:32,819 | INFO | users=184851 items=123537 train_interactions=1181358
+2026-08-29 05:50:32,820 | INFO | CATALOG_PRIORS popularity_alpha=0.000000 transition_beta=0.000000 source=train_histories_only enabled=False
+2026-08-29 08:05:49,829 | INFO | ITEM_VECTOR_ARTIFACT path=/workspace/C111950020/cache/mamba_multi_agent/amazon-baby-products_123537_e26bb661cd45.pt fingerprint=e26bb661cd45
+2026-08-29 08:05:50,133 | INFO | agent_parameters={'long': 8321, 'short': 8321, 'coordinator': 7185, 'shared_projection': 327680}
+2026-08-29 08:05:51,272 | INFO | training_transitions=500000
+2026-08-29 08:05:51,272 | INFO | schedule specialist_epochs=3 coordinator_epochs=2 rl_epochs=20 validate_every_steps=1000 monitor=ndcg@10 early_stopping_patience=12
+2026-08-29 08:09:43,255 | INFO | VALID_STEP step=1000 stage=specialists epoch=1 ndcg@10=0.001389 recall@10=0.002699 improved=True
+2026-08-29 08:09:43,258 | INFO | BEST_CHECKPOINT step=1000 stage=specialists ndcg@10=0.001389 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 08:13:37,625 | INFO | VALID_STEP step=2000 stage=specialists epoch=1 ndcg@10=0.002277 recall@10=0.004528 improved=True
+2026-08-29 08:13:37,628 | INFO | BEST_CHECKPOINT step=2000 stage=specialists ndcg@10=0.002277 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 08:17:31,265 | INFO | VALID_STEP step=3000 stage=specialists epoch=1 ndcg@10=0.002243 recall@10=0.004506 improved=False
+2026-08-29 08:20:07,178 | INFO | stage=specialists epoch=1 loss=7.353202 steps=3907 transitions/s=729.60
+2026-08-29 08:21:20,711 | INFO | VALID_STEP step=4000 stage=specialists epoch=2 ndcg@10=0.005189 recall@10=0.009624 improved=True
+2026-08-29 08:21:20,714 | INFO | BEST_CHECKPOINT step=4000 stage=specialists ndcg@10=0.005189 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 08:25:13,776 | INFO | VALID_STEP step=5000 stage=specialists epoch=2 ndcg@10=0.005782 recall@10=0.011058 improved=True
+2026-08-29 08:25:13,780 | INFO | BEST_CHECKPOINT step=5000 stage=specialists ndcg@10=0.005782 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 08:29:06,419 | INFO | VALID_STEP step=6000 stage=specialists epoch=2 ndcg@10=0.006392 recall@10=0.012286 improved=True
+2026-08-29 08:29:06,422 | INFO | BEST_CHECKPOINT step=6000 stage=specialists ndcg@10=0.006392 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 08:32:59,684 | INFO | VALID_STEP step=7000 stage=specialists epoch=2 ndcg@10=0.006244 recall@10=0.012399 improved=False
+2026-08-29 08:35:22,825 | INFO | stage=specialists epoch=2 loss=6.762447 steps=3907 transitions/s=725.78
+2026-08-29 08:36:51,856 | INFO | VALID_STEP step=8000 stage=specialists epoch=3 ndcg@10=0.007228 recall@10=0.014601 improved=True
+2026-08-29 08:36:51,860 | INFO | BEST_CHECKPOINT step=8000 stage=specialists ndcg@10=0.007228 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 08:40:45,549 | INFO | VALID_STEP step=9000 stage=specialists epoch=3 ndcg@10=0.010120 recall@10=0.018604 improved=True
+2026-08-29 08:40:45,553 | INFO | BEST_CHECKPOINT step=9000 stage=specialists ndcg@10=0.010120 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 08:44:39,085 | INFO | VALID_STEP step=10000 stage=specialists epoch=3 ndcg@10=0.009296 recall@10=0.018290 improved=False
+2026-08-29 08:48:31,282 | INFO | VALID_STEP step=11000 stage=specialists epoch=3 ndcg@10=0.011461 recall@10=0.021801 improved=True
+2026-08-29 08:48:31,285 | INFO | BEST_CHECKPOINT step=11000 stage=specialists ndcg@10=0.011461 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 08:50:39,673 | INFO | stage=specialists epoch=3 loss=6.329183 steps=3907 transitions/s=724.14
+2026-08-29 08:51:58,787 | INFO | VALID_STEP step=12000 stage=coordinator epoch=1 ndcg@10=0.012921 recall@10=0.024311 improved=True
+2026-08-29 08:51:58,791 | INFO | BEST_CHECKPOINT step=12000 stage=coordinator ndcg@10=0.012921 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 08:51:58,791 | INFO | LEARNING_RATE step=12000 stage=coordinator lr=0.0002
+2026-08-29 08:54:06,826 | INFO | VALID_STEP step=13000 stage=coordinator epoch=1 ndcg@10=0.012762 recall@10=0.024187 improved=False
+2026-08-29 08:54:06,826 | INFO | LEARNING_RATE step=13000 stage=coordinator lr=0.0002
+2026-08-29 08:56:14,590 | INFO | VALID_STEP step=14000 stage=coordinator epoch=1 ndcg@10=0.012672 recall@10=0.024079 improved=False
+2026-08-29 08:56:14,591 | INFO | LEARNING_RATE step=14000 stage=coordinator lr=0.0002
+2026-08-29 08:58:22,856 | INFO | VALID_STEP step=15000 stage=coordinator epoch=1 ndcg@10=0.012618 recall@10=0.024236 improved=False
+2026-08-29 08:58:22,856 | INFO | LEARNING_RATE step=15000 stage=coordinator lr=0.0002
+2026-08-29 08:59:05,343 | INFO | stage=coordinator epoch=1 loss=3.027851 steps=3907 transitions/s=1905.62
+2026-08-29 09:00:31,564 | INFO | VALID_STEP step=16000 stage=coordinator epoch=2 ndcg@10=0.012509 recall@10=0.024057 improved=False
+2026-08-29 09:00:31,564 | INFO | LEARNING_RATE step=16000 stage=coordinator lr=0.0001
+2026-08-29 09:02:40,300 | INFO | VALID_STEP step=17000 stage=coordinator epoch=2 ndcg@10=0.012438 recall@10=0.023960 improved=False
+2026-08-29 09:02:40,300 | INFO | LEARNING_RATE step=17000 stage=coordinator lr=0.0001
+2026-08-29 09:04:48,553 | INFO | VALID_STEP step=18000 stage=coordinator epoch=2 ndcg@10=0.012342 recall@10=0.023841 improved=False
+2026-08-29 09:04:48,553 | INFO | LEARNING_RATE step=18000 stage=coordinator lr=0.0001
+2026-08-29 09:06:57,001 | INFO | VALID_STEP step=19000 stage=coordinator epoch=2 ndcg@10=0.012257 recall@10=0.023754 improved=False
+2026-08-29 09:06:57,001 | INFO | LEARNING_RATE step=19000 stage=coordinator lr=0.0001
+2026-08-29 09:07:33,626 | INFO | stage=coordinator epoch=2 loss=3.010067 steps=3907 transitions/s=1892.13
+2026-08-29 09:09:56,062 | INFO | VALID_STEP step=20000 stage=joint epoch=1 ndcg@10=0.010953 recall@10=0.022240 improved=False
+2026-08-29 09:09:56,062 | INFO | LEARNING_RATE step=20000 stage=joint lr=5e-05
+2026-08-29 09:13:53,949 | INFO | VALID_STEP step=21000 stage=joint epoch=1 ndcg@10=0.011688 recall@10=0.022997 improved=False
+2026-08-29 09:13:53,949 | INFO | LEARNING_RATE step=21000 stage=joint lr=5e-05
+2026-08-29 09:17:54,835 | INFO | VALID_STEP step=22000 stage=joint epoch=1 ndcg@10=0.011338 recall@10=0.022418 improved=False
+2026-08-29 09:17:54,836 | INFO | LEARNING_RATE step=22000 stage=joint lr=5e-05
+2026-08-29 09:21:54,163 | INFO | VALID_STEP step=23000 stage=joint epoch=1 ndcg@10=0.011661 recall@10=0.022964 improved=False
+2026-08-29 09:21:54,163 | INFO | LEARNING_RATE step=23000 stage=joint lr=5e-05
+2026-08-29 09:23:14,077 | INFO | stage=joint epoch=1 loss=-0.641131 steps=3907 transitions/s=701.90
+2026-08-29 09:25:52,195 | INFO | VALID_STEP step=24000 stage=joint epoch=2 ndcg@10=0.011975 recall@10=0.023343 improved=False
+2026-08-29 09:25:52,196 | INFO | LEARNING_RATE step=24000 stage=joint lr=5e-05
+2026-08-29 09:29:51,976 | INFO | VALID_STEP step=25000 stage=joint epoch=2 ndcg@10=0.011317 recall@10=0.023073 improved=False
+2026-08-29 09:29:51,976 | INFO | LEARNING_RATE step=25000 stage=joint lr=5e-05
+2026-08-29 09:33:52,076 | INFO | VALID_STEP step=26000 stage=joint epoch=2 ndcg@10=0.012206 recall@10=0.024387 improved=False
+2026-08-29 09:33:52,076 | INFO | LEARNING_RATE step=26000 stage=joint lr=5e-05
+2026-08-29 09:37:49,534 | INFO | VALID_STEP step=27000 stage=joint epoch=2 ndcg@10=0.012744 recall@10=0.024744 improved=False
+2026-08-29 09:37:49,535 | INFO | LEARNING_RATE step=27000 stage=joint lr=5e-05
+2026-08-29 09:38:52,431 | INFO | stage=joint epoch=2 loss=-0.692157 steps=3907 transitions/s=703.32
+2026-08-29 09:41:47,679 | INFO | VALID_STEP step=28000 stage=joint epoch=3 ndcg@10=0.012356 recall@10=0.024252 improved=False
+2026-08-29 09:41:47,679 | INFO | LEARNING_RATE step=28000 stage=joint lr=5e-05
+2026-08-29 09:45:45,012 | INFO | VALID_STEP step=29000 stage=joint epoch=3 ndcg@10=0.013232 recall@10=0.025193 improved=True
+2026-08-29 09:45:45,015 | INFO | BEST_CHECKPOINT step=29000 stage=joint ndcg@10=0.013232 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 09:45:45,016 | INFO | LEARNING_RATE step=29000 stage=joint lr=5e-05
+2026-08-29 09:49:44,623 | INFO | VALID_STEP step=30000 stage=joint epoch=3 ndcg@10=0.012407 recall@10=0.024495 improved=False
+2026-08-29 09:49:44,623 | INFO | LEARNING_RATE step=30000 stage=joint lr=5e-05
+2026-08-29 09:53:42,071 | INFO | VALID_STEP step=31000 stage=joint epoch=3 ndcg@10=0.013476 recall@10=0.025794 improved=True
+2026-08-29 09:53:42,074 | INFO | BEST_CHECKPOINT step=31000 stage=joint ndcg@10=0.013476 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 09:53:42,075 | INFO | LEARNING_RATE step=31000 stage=joint lr=5e-05
+2026-08-29 09:54:28,870 | INFO | stage=joint epoch=3 loss=-0.720978 steps=3907 transitions/s=704.47
+2026-08-29 09:57:41,831 | INFO | VALID_STEP step=32000 stage=joint epoch=4 ndcg@10=0.012366 recall@10=0.024339 improved=False
+2026-08-29 09:57:41,831 | INFO | LEARNING_RATE step=32000 stage=joint lr=5e-05
+2026-08-29 10:01:40,725 | INFO | VALID_STEP step=33000 stage=joint epoch=4 ndcg@10=0.013018 recall@10=0.025074 improved=False
+2026-08-29 10:01:40,725 | INFO | LEARNING_RATE step=33000 stage=joint lr=5e-05
+2026-08-29 10:05:39,512 | INFO | VALID_STEP step=34000 stage=joint epoch=4 ndcg@10=0.012976 recall@10=0.025053 improved=False
+2026-08-29 10:05:39,512 | INFO | LEARNING_RATE step=34000 stage=joint lr=5e-05
+2026-08-29 10:09:37,684 | INFO | VALID_STEP step=35000 stage=joint epoch=4 ndcg@10=0.013034 recall@10=0.025691 improved=False
+2026-08-29 10:09:37,684 | INFO | LEARNING_RATE step=35000 stage=joint lr=2.5e-05
+2026-08-29 10:10:07,199 | INFO | stage=joint epoch=4 loss=-0.745867 steps=3907 transitions/s=702.97
+2026-08-29 10:13:36,312 | INFO | VALID_STEP step=36000 stage=joint epoch=5 ndcg@10=0.013554 recall@10=0.026535 improved=True
+2026-08-29 10:13:36,315 | INFO | BEST_CHECKPOINT step=36000 stage=joint ndcg@10=0.013554 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 10:13:36,315 | INFO | LEARNING_RATE step=36000 stage=joint lr=2.5e-05
+2026-08-29 10:17:36,423 | INFO | VALID_STEP step=37000 stage=joint epoch=5 ndcg@10=0.014497 recall@10=0.027411 improved=True
+2026-08-29 10:17:36,426 | INFO | BEST_CHECKPOINT step=37000 stage=joint ndcg@10=0.014497 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 10:17:36,426 | INFO | LEARNING_RATE step=37000 stage=joint lr=2.5e-05
+2026-08-29 10:21:33,612 | INFO | VALID_STEP step=38000 stage=joint epoch=5 ndcg@10=0.014099 recall@10=0.026859 improved=False
+2026-08-29 10:21:33,612 | INFO | LEARNING_RATE step=38000 stage=joint lr=2.5e-05
+2026-08-29 10:25:31,873 | INFO | VALID_STEP step=39000 stage=joint epoch=5 ndcg@10=0.013753 recall@10=0.026659 improved=False
+2026-08-29 10:25:31,873 | INFO | LEARNING_RATE step=39000 stage=joint lr=2.5e-05
+2026-08-29 10:25:44,772 | INFO | stage=joint epoch=5 loss=-0.780342 steps=3907 transitions/s=703.21
+2026-08-29 10:29:29,284 | INFO | VALID_STEP step=40000 stage=joint epoch=6 ndcg@10=0.014708 recall@10=0.027990 improved=True
+2026-08-29 10:29:29,288 | INFO | BEST_CHECKPOINT step=40000 stage=joint ndcg@10=0.014708 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 10:29:29,288 | INFO | LEARNING_RATE step=40000 stage=joint lr=2.5e-05
+2026-08-29 10:33:29,344 | INFO | VALID_STEP step=41000 stage=joint epoch=6 ndcg@10=0.015131 recall@10=0.028336 improved=True
+2026-08-29 10:33:29,348 | INFO | BEST_CHECKPOINT step=41000 stage=joint ndcg@10=0.015131 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 10:33:29,348 | INFO | LEARNING_RATE step=41000 stage=joint lr=2.5e-05
+2026-08-29 10:37:25,188 | INFO | VALID_STEP step=42000 stage=joint epoch=6 ndcg@10=0.013770 recall@10=0.026914 improved=False
+2026-08-29 10:37:25,189 | INFO | LEARNING_RATE step=42000 stage=joint lr=2.5e-05
+2026-08-29 10:40:23,653 | INFO | stage=joint epoch=6 loss=-0.786729 steps=3907 transitions/s=705.58
+2026-08-29 10:41:24,552 | INFO | VALID_STEP step=43000 stage=joint epoch=7 ndcg@10=0.014055 recall@10=0.027438 improved=False
+2026-08-29 10:41:24,553 | INFO | LEARNING_RATE step=43000 stage=joint lr=2.5e-05
+2026-08-29 10:45:22,532 | INFO | VALID_STEP step=44000 stage=joint epoch=7 ndcg@10=0.013762 recall@10=0.026221 improved=False
+2026-08-29 10:45:22,532 | INFO | LEARNING_RATE step=44000 stage=joint lr=2.5e-05
+2026-08-29 10:49:21,289 | INFO | VALID_STEP step=45000 stage=joint epoch=7 ndcg@10=0.015549 recall@10=0.028975 improved=True
+2026-08-29 10:49:21,293 | INFO | BEST_CHECKPOINT step=45000 stage=joint ndcg@10=0.015549 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 10:49:21,293 | INFO | LEARNING_RATE step=45000 stage=joint lr=2.5e-05
+2026-08-29 10:53:18,900 | INFO | VALID_STEP step=46000 stage=joint epoch=7 ndcg@10=0.015200 recall@10=0.028699 improved=False
+2026-08-29 10:53:18,900 | INFO | LEARNING_RATE step=46000 stage=joint lr=2.5e-05
+2026-08-29 10:55:58,971 | INFO | stage=joint epoch=7 loss=-0.793690 steps=3907 transitions/s=705.47
+2026-08-29 10:57:17,126 | INFO | VALID_STEP step=47000 stage=joint epoch=8 ndcg@10=0.015958 recall@10=0.029662 improved=True
+2026-08-29 10:57:17,129 | INFO | BEST_CHECKPOINT step=47000 stage=joint ndcg@10=0.015958 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 10:57:17,130 | INFO | LEARNING_RATE step=47000 stage=joint lr=2.5e-05
+2026-08-29 11:01:16,001 | INFO | VALID_STEP step=48000 stage=joint epoch=8 ndcg@10=0.015211 recall@10=0.027671 improved=False
+2026-08-29 11:01:16,001 | INFO | LEARNING_RATE step=48000 stage=joint lr=2.5e-05
+2026-08-29 11:05:14,060 | INFO | VALID_STEP step=49000 stage=joint epoch=8 ndcg@10=0.014290 recall@10=0.027162 improved=False
+2026-08-29 11:05:14,060 | INFO | LEARNING_RATE step=49000 stage=joint lr=2.5e-05
+2026-08-29 11:09:13,499 | INFO | VALID_STEP step=50000 stage=joint epoch=8 ndcg@10=0.015352 recall@10=0.028986 improved=False
+2026-08-29 11:09:13,499 | INFO | LEARNING_RATE step=50000 stage=joint lr=2.5e-05
+2026-08-29 11:11:37,371 | INFO | stage=joint epoch=8 loss=-0.801477 steps=3907 transitions/s=704.25
+2026-08-29 11:13:12,029 | INFO | VALID_STEP step=51000 stage=joint epoch=9 ndcg@10=0.015021 recall@10=0.028179 improved=False
+2026-08-29 11:13:12,030 | INFO | LEARNING_RATE step=51000 stage=joint lr=1.25e-05
+2026-08-29 11:17:08,107 | INFO | VALID_STEP step=52000 stage=joint epoch=9 ndcg@10=0.015010 recall@10=0.028158 improved=False
+2026-08-29 11:17:08,107 | INFO | LEARNING_RATE step=52000 stage=joint lr=1.25e-05
+2026-08-29 11:21:06,279 | INFO | VALID_STEP step=53000 stage=joint epoch=9 ndcg@10=0.016551 recall@10=0.030295 improved=True
+2026-08-29 11:21:06,283 | INFO | BEST_CHECKPOINT step=53000 stage=joint ndcg@10=0.016551 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019/best_validation.pt
+2026-08-29 11:21:06,283 | INFO | LEARNING_RATE step=53000 stage=joint lr=1.25e-05
+2026-08-29 11:25:06,975 | INFO | VALID_STEP step=54000 stage=joint epoch=9 ndcg@10=0.016078 recall@10=0.029808 improved=False
+2026-08-29 11:25:06,975 | INFO | LEARNING_RATE step=54000 stage=joint lr=1.25e-05
+2026-08-29 11:27:13,159 | INFO | stage=joint epoch=9 loss=-0.803017 steps=3907 transitions/s=705.12
+2026-08-29 11:29:04,779 | INFO | VALID_STEP step=55000 stage=joint epoch=10 ndcg@10=0.016165 recall@10=0.029732 improved=False
+2026-08-29 11:29:04,779 | INFO | LEARNING_RATE step=55000 stage=joint lr=1.25e-05
+2026-08-29 11:33:01,943 | INFO | VALID_STEP step=56000 stage=joint epoch=10 ndcg@10=0.015591 recall@10=0.029002 improved=False
+2026-08-29 11:33:01,943 | INFO | LEARNING_RATE step=56000 stage=joint lr=1.25e-05
+2026-08-29 11:36:59,987 | INFO | VALID_STEP step=57000 stage=joint epoch=10 ndcg@10=0.015755 recall@10=0.029629 improved=False
+2026-08-29 11:36:59,987 | INFO | LEARNING_RATE step=57000 stage=joint lr=6.25e-06
+2026-08-29 11:40:58,593 | INFO | VALID_STEP step=58000 stage=joint epoch=10 ndcg@10=0.015697 recall@10=0.028942 improved=False
+2026-08-29 11:40:58,593 | INFO | LEARNING_RATE step=58000 stage=joint lr=6.25e-06
+2026-08-29 11:42:48,906 | INFO | stage=joint epoch=10 loss=-0.812256 steps=3907 transitions/s=704.87
+2026-08-29 11:44:57,431 | INFO | VALID_STEP step=59000 stage=joint epoch=11 ndcg@10=0.016272 recall@10=0.029970 improved=False
+2026-08-29 11:44:57,432 | INFO | LEARNING_RATE step=59000 stage=joint lr=6.25e-06
+2026-08-29 11:48:55,982 | INFO | VALID_STEP step=60000 stage=joint epoch=11 ndcg@10=0.016217 recall@10=0.029867 improved=False
+2026-08-29 11:48:55,982 | INFO | LEARNING_RATE step=60000 stage=joint lr=6.25e-06
+2026-08-29 11:52:54,719 | INFO | VALID_STEP step=61000 stage=joint epoch=11 ndcg@10=0.015777 recall@10=0.029510 improved=False
+2026-08-29 11:52:54,719 | INFO | LEARNING_RATE step=61000 stage=joint lr=3.125e-06
+2026-08-29 11:56:52,556 | INFO | VALID_STEP step=62000 stage=joint epoch=11 ndcg@10=0.016034 recall@10=0.029748 improved=False
+2026-08-29 11:56:52,557 | INFO | LEARNING_RATE step=62000 stage=joint lr=3.125e-06
+2026-08-29 11:58:24,601 | INFO | stage=joint epoch=11 loss=-0.816306 steps=3907 transitions/s=705.55
+2026-08-29 12:00:49,773 | INFO | VALID_STEP step=63000 stage=joint epoch=12 ndcg@10=0.016054 recall@10=0.029829 improved=False
+2026-08-29 12:00:49,773 | INFO | LEARNING_RATE step=63000 stage=joint lr=3.125e-06
+2026-08-29 12:04:48,795 | INFO | VALID_STEP step=64000 stage=joint epoch=12 ndcg@10=0.016421 recall@10=0.030241 improved=False
+2026-08-29 12:04:48,796 | INFO | LEARNING_RATE step=64000 stage=joint lr=3.125e-06
+2026-08-29 12:08:48,419 | INFO | VALID_STEP step=65000 stage=joint epoch=12 ndcg@10=0.015511 recall@10=0.029115 improved=False
+2026-08-29 12:08:48,420 | INFO | LEARNING_RATE step=65000 stage=joint lr=1.5625e-06
+2026-08-29 12:08:48,420 | INFO | EARLY_STOP step=65000 checks_without_improvement=12 best_step=53000 best_ndcg@10=0.016551
+2026-08-29 12:08:48,420 | INFO | stage=joint epoch=12 loss=-0.823656 steps=2488 transitions/s=702.53
+2026-08-29 12:09:45,466 | INFO | VALID_STEP step=65000 stage=final epoch=0 ndcg@10=0.015511 recall@10=0.029115 improved=False
+2026-08-29 12:09:45,467 | INFO | RESTORE_BEST step=53000 stage=joint ndcg@10=0.016551
+2026-08-29 12:11:39,900 | INFO | VALID_BEST {"ndcg@10": 0.016550734617805672, "ndcg@5": 0.013067853112141339, "recall@10": 0.03029466976105079, "recall@5": 0.01944268627164581, "scores_per_second": 402106174.44569886, "users_per_second": 3254.945275064951}
+2026-08-29 12:11:39,900 | INFO | TEST_FINAL {"ndcg@10": 0.019082703813803673, "ndcg@5": 0.015522867829081072, "recall@10": 0.03349183937333312, "recall@5": 0.022423465385634916, "scores_per_second": 396682156.2014716, "users_per_second": 3211.039253029227}
+2026-08-29 12:11:39,900 | INFO | TARGET_RESULT metric=recall@10 target=>0.150000 actual=0.033492 achieved=False
+2026-08-29 12:12:38,965 | INFO | outputs=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-baby-products/20260829_054019

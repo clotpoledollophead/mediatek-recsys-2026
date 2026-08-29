@@ -1,0 +1,744 @@
+[
+  {
+    "user_index": 0,
+    "history": [
+      37792,
+      181088,
+      1142,
+      295,
+      1729,
+      24430,
+      42176,
+      10340,
+      100427,
+      100896,
+      23641,
+      19069
+    ],
+    "target": 109100,
+    "top_items": [
+      422445,
+      256132,
+      377662,
+      139696,
+      28662,
+      185915,
+      122127,
+      275021,
+      244695,
+      8
+    ],
+    "agent_weights": {
+      "long": 0.274254,
+      "short": 0.725746
+    },
+    "recommendation": {
+      "item_index": 422445,
+      "item_text": "Clover CNC-137 Soft Touch Steel Crochet Hooks Size 4 (1.25mm), Each Arts, Crafts & Sewing Unit of Sale: Each Lightweight and ergonomic. This crochet hook is designed to make crocheting comfortable for fingers and hand. The crochet hook has a built in soft cushion for easy crocheting.",
+      "reason": "no-shrink, no-pill, no-fades, no-shrink, no-pills, no-fades, no-shrink, no-pills,"
+    }
+  },
+  {
+    "user_index": 1,
+    "history": [
+      15654,
+      33756,
+      16980,
+      14919
+    ],
+    "target": 441198,
+    "top_items": [
+      149407,
+      35317,
+      74245,
+      17141,
+      25244,
+      246976,
+      320106,
+      49687,
+      364274,
+      10878
+    ],
+    "agent_weights": {
+      "long": 0.476641,
+      "short": 0.523359
+    },
+    "recommendation": {
+      "item_index": 149407,
+      "item_text": "HTVRONT White HTV Heat Transfer Vinyl Roll - 12\" x 40ft White Iron on Vinyl for Shirts - Easy to Cut & Weed HTV Vinyl for Clothes Amazon Home 【EASY TO CUT, WEED & TRANSFER】 Our white heat transfer vinyl roll is premium quality with very good cutting application characteristics, which allows you to cut the designs precisely and easy to weed and transfer. Quickly and easily apply the adhesive-backed htv vinyl to fabric using a hot iron or heat press. 【EXCELLENT STICKNESS & MACHINE WASHABLE】HTVRONT htv vinyl rolls have excellent stickness, durable and won't wrinkle, crack or peel off from your clothes. Our iron on vinyl for cricut is durable enough to hold even after repeated washes, please wait 24 hours before the first wash. 【LARGE ROLL & WIDE APPLICATION】This 12in*40ft large size white iron on vinyl roll allows you make good use of edge materials to create your own design. Cut the size into what you need and save more HTV material! This white heat transfer vinyl can be used in many applications such as T-shirts, hats, pillows, shoes, bags and more. Perfect for special occasions and seasonal crafts plus everyday celebrations! 【SAFETY & ECO FRIENDLY】HTVRONT Premium htv heat transfer vinyl is designed to offer flexibility without compromising the durability and strength of the vinyl. Our htv roll is safe to apply on kids clothing. Keep your kids safe, stylish, and chemical free. 【Great Service】If you are not satisfied with our iron on vinyl, please feel free to contact us. If you like our white htv vinyl, please help us share it with more craft lovers or any social media you own.",
+      "reason": "-Speed Professional Cutter. CRAFT-SIZED - This roll of EasyWeed measures in at 11.8\" wide x 3ft long— perfectly sized for compatibility with virtually any"
+    }
+  },
+  {
+    "user_index": 2,
+    "history": [
+      245204,
+      78959,
+      78961,
+      245205,
+      68419,
+      37275,
+      37344,
+      245206,
+      99245,
+      147119,
+      99246,
+      245207,
+      245208,
+      147116,
+      186903,
+      46048,
+      178598,
+      43277
+    ],
+    "target": 185826,
+    "top_items": [
+      88863,
+      142712,
+      256232,
+      255577,
+      252883,
+      319281,
+      28506,
+      369602,
+      124679,
+      75086
+    ],
+    "agent_weights": {
+      "long": 0.300438,
+      "short": 0.699562
+    },
+    "recommendation": {
+      "item_index": 88863,
+      "item_text": "addi Knitting Needle Turbo Circular Skacel Blue Cord 40 inch (100cm) Size US 19 (15.0mm) Amazon Home Addi Turbo, the circular needle that started it all, and the true choice of professional knitters worldwide! The fast needle with the natural touch. Very soft cord with smooth transfer. Won't snag. Quiet and very fast.",
+      "reason": "Jefferson Nickel, Lincoln Cent, Buffalo Nickel, Morgan Dollar, Indian Head Nickel, Walking Liberty Half Dollar, and Liberty Seated Dollar. The coins are in uncirculated condition. The"
+    }
+  },
+  {
+    "user_index": 3,
+    "history": [
+      26765,
+      26766,
+      26767,
+      26768
+    ],
+    "target": 26769,
+    "top_items": [
+      119290,
+      171292,
+      381904,
+      405223,
+      136529,
+      338297,
+      119289,
+      154688,
+      453847,
+      171294
+    ],
+    "agent_weights": {
+      "long": 0.599778,
+      "short": 0.400222
+    },
+    "recommendation": {
+      "item_index": 119290,
+      "item_text": "Solid Red Anti-Pill Fleece Fabric by The Yard (Medium Weight) Multiple yard orders will come in one piece, e.g. Quantity 3 will come as a 3 yard piece High Quality Material, and Clear Prints 100% Polyester, Anti-Pill 60 inches wide 340 Grams Per Yard High quality fleece fabric by the yard, that's what we do. We only offer prints that are made well, and will not pill with washing. Fabric will come in one continuous piece, or can be cut at your request. A perfect medium weight, 100% polyester fleece for all of your needs.",
+      "reason": "Value. | Timeless Treasures Everyday Value. | Timeless Treasures Everyday Value. | Timeless Treasures Everyday Value. | Timeless Treasures Everyday Value. | Tim"
+    }
+  },
+  {
+    "user_index": 4,
+    "history": [
+      236311,
+      46605,
+      244564,
+      9053,
+      444102,
+      11437,
+      137414,
+      147864,
+      77386,
+      64027,
+      187804,
+      60655,
+      47767,
+      444103
+    ],
+    "target": 163239,
+    "top_items": [
+      147618,
+      32704,
+      415522,
+      26991,
+      179161,
+      490194,
+      129673,
+      24755,
+      231893,
+      367453
+    ],
+    "agent_weights": {
+      "long": 0.663451,
+      "short": 0.336549
+    },
+    "recommendation": {
+      "item_index": 147618,
+      "item_text": "2 Pack Sublimation Blanks Tumblers Width Measurer, Easily Measure The Height and Width of Your Sublimation Tumblers, Use for Heat Press Sublimation Blanks Tumblers Skinny Straight Cup Arts, Crafts & Sewing ❤️ 【size】15 in / 37cm. Environmentally friendly PP plastic material. Sublimation Tumbler Width Tape Measure. Easily Measure Your Sublimation Tumblers ❤️ Simply wrap around the body of the Sublimation Tumbler and you will get the exact width! Make Sure your sublimation paper design is the same size as your Blank Sublimation Tumbler. ❤️ Use a ruler to accurately measure the width and height of the cup to ensure that the size of the sublimation paper is exactly the same as the size of the Sublimation Tumbler, avoid scrapping the cup due to uneven and discontinuous patterns when making the cup ❤️ sublimation tumbler, sublimation tumblers, sublimation tumblers 20 oz skinny, tumbler press, blank tumblers, black cups,20oz sublimation tumbler blank,20 oz sublimation tumbler skinny straight, sublimation blanks tumbler, sublimation blank. ❤️ sublimation mugs, sublimation tumbler blank, blank sublimation products, sublimation cup, sublimation tumbler blanks, heat press parts & accessories, sublimation blanks tumblers, tumblers sublimation blanks, sublimation coating for tumblers, sublimation supplies.",
+      "reason": "sensitive and non-heat sensitive fabric, can be used for all kinds of pillow, such as cotton, polyester, wool, silk, etc. Easy to clean: the pillow case is made of polyester"
+    }
+  },
+  {
+    "user_index": 5,
+    "history": [
+      254450,
+      17940,
+      37332,
+      33006,
+      238603,
+      9841
+    ],
+    "target": 6033,
+    "top_items": [
+      345433,
+      230774,
+      286028,
+      244254,
+      62995,
+      325961,
+      482941,
+      36397,
+      10153,
+      238767
+    ],
+    "agent_weights": {
+      "long": 0.47136,
+      "short": 0.52864
+    },
+    "recommendation": {
+      "item_index": 345433,
+      "item_text": "Perler Colors of Nature Deluxe Box Caps Beads Kit, 4000pcs Arts, Crafts & Sewing This Perler kit includes 4000 solid-top beads, pegboard, tweezers, pattern sheet with instructions, and ironing paper. A fun alternative to classic Perler beads, Perler caps create a finished look with their unique solid tops. In case you need a little inspiration, this fuse bead kit comes with a design sheet that features 10 awesome Perler patterns! Crafting with Perler beads is an engaging and fun activity that kids will love! Set requires ages 12 and up, and ironing must be done by an adult only. This bulk bead kit includes tons of different nature color themed Perler cap beads that you can use to create all kinds of personalized patterns! Includes 4000 solid-top beads, pegboard, tweezers, pattern sheet with instructions, and ironing paper. This Perler set is designed for ages 12 and up, and all ironing must be done by an adult.",
+      "reason": "keys are easy to use. Just place the key on the string and the key will fly away. The key will not fall off. The key will not break. The key will not get stuck."
+    }
+  },
+  {
+    "user_index": 6,
+    "history": [
+      10336,
+      27621,
+      427541,
+      433370,
+      128712,
+      176448,
+      196792,
+      372724,
+      158587
+    ],
+    "target": 43130,
+    "top_items": [
+      2192,
+      8930,
+      6030,
+      4718,
+      303149,
+      50325,
+      410954,
+      331592,
+      267882,
+      308459
+    ],
+    "agent_weights": {
+      "long": 0.526343,
+      "short": 0.473657
+    },
+    "recommendation": {
+      "item_index": 2192,
+      "item_text": "skyyue B4 Diamond Painting Led Light Pad Kits,DIY Dimmable Light Brightness Table,Portable Led Tracing Light Board,B4 Diamond Painting Pads,Best for Partial & Full Drill Drill Diamond Painting. Arts, Crafts & Sewing Diamond Painting Full Kit–Skyyue diamond painting kits including 1 x Diamond painting(12*16Inch),1 x B4 LED light pad with 5ft USB cable,1 X Red roller,128 label stickers,1 x 28 grids storage box,20 x seal bags,20 x glue clay,5 x LED diamond pen, 4 x clips,3 x diamond tray,1 x diamond fixing tool,1 x Red diamond painting roller,1x tweezers, and 1 x zipper handbag for storage Multifunction Diamond Painting Accessories--The diamond painting kit is ideal for adults and children.They are ideal for 5D diamond painting.The diamond painting light board has a lifespan of up to 50,000 hours and low heat level. Flicker-Free and eco-friendly LED, advanced eyesight-protected technology, no more sore eyes after long-hour working. CONVENIENT & EFFICIENT--We offer you greater freedom to paint when and wherever you want thanks to our 2 meter USB cable BIGGER than any other kit! Connect it to the PC or take power from any charger.3 level brightness controlled by one single switch button. I believe you will love our diamond painting accesories,but also for Stenciling, 2D Animation, Calligraphy, Embossing, Scrapbooking, Tattoo Transferring, Sketching & Drawing, Sewing projects, Stained Glass...And Help you Improve tile diamond paint speed and reduce installer fatigue/stress. Diamond painting and Accessories-5D DIY diamond painting can experience a sense of achievement, learn to reduce stress, emotional adjustment, enhance self-confidence and perseverance cultivate patience, the elderly and children are suitable.Skyyue's package can help you to reduce installer fatigue/stress and increase your happiness on diamond painting.And you will get A free painting to start your way on painting. FROM SKYYUE : Feature : A :The only diamond painting kit 5D that youwill buy in your life.You don't need to seek dazzling gadgets on market, you get every things on Skyyue Diamond Painting Kit. B :For DIY and professionals.Skyyue is very fast to install and to remove! very durable and precise!!Saving installers time and reputation!System brings perfect result each time!! C :Transparent AcrylicSurface: as glistening as a glass panel, the light emitted from the pad through the paper presents the images more clearly and makes tracing images more easily. LED ensures extreme low calorific value and life span up to 50000 hours. Package Included: 1 x B4 LED light pad 1 x Diamond painting(12*16Inch) 1 x USB cable (200cm/78.5inch) 128 label stickers 1 x 28 grids storage box 20 x PVC bags 20 x glue clay 5 x LED diamond pen 4 x clips 3 x diamond tray 1 x diamond fixing tool 1 x Red diamond painting roller 1x tweezers 1 x zipper handbag for storage 1 x Detachable metal stand Let's enjoy your diamond painting time!! Try it and you will love it.",
+      "reason": "will replace it for you.\n\nDiamond Painting DIY Kit\n\nDiamond Painting DIY Kit\n\nDiamond Painting DIY Kit\n\nDiamond Painting DIY Kit"
+    }
+  },
+  {
+    "user_index": 7,
+    "history": [
+      83839,
+      44348,
+      83840,
+      83841
+    ],
+    "target": 22515,
+    "top_items": [
+      119200,
+      16853,
+      25056,
+      8316,
+      206482,
+      127354,
+      422607,
+      5416,
+      122650,
+      74189
+    ],
+    "agent_weights": {
+      "long": 0.551725,
+      "short": 0.448275
+    },
+    "recommendation": {
+      "item_index": 119200,
+      "item_text": "U.S. Art Supply Pouring Masters 8-Color Ready to Pour Acrylic Pouring Paint Set - Premium Pre-Mixed High Flow 8-Ounce Bottles - for Canvas, Wood, Paper, Crafts, Tile, Rocks and More Tools & Home Improvement Large 8 OUNCE Bottle Set - Pick from 8 dynamic and Brilliant Ready to Pour acrylic paint colors. They are ready to go straight into the mix cup, and perfectly formulated to tilt, swipe, and puddle. Pouring Masters Kit Includes 2 Ounce Silicone oil and 16 Ounce Gloss Pouring Medium may also be added to adjust viscosity and create additional cells. Can be used with other pouring acrylic mediums to deliver flawless and effortless cells and effects that slide over the canvas. Ready to Pour colors are formulated with a viscosity (Thickness) that is ideal for ACRYLIC POURING right out of the bottle that creates exceptional cells and Color Movement. The success of your artwork will depend on consistent flow of your paint. POURING MASTERS Ready to Pour paints are premixed to the consistency of honey. This assures that each color will flow over, and with each other when tilting the canvas. Great for Dirty Pour Technique, Flip Cup Technique, Dutch Pours, Tree Ring Pours and many other techniques you invent as you learn the Art of Acrylic Pouring",
+      "reason": "The alcohol ink for resin is a permanent ink that will not fade or bleed. The alcohol ink for resin is a permanent ink that will not fade or bleed. The alcohol ink for resin is a permanent"
+    }
+  },
+  {
+    "user_index": 8,
+    "history": [
+      20052,
+      462649,
+      454053,
+      19110,
+      20356,
+      116332,
+      10327,
+      5183,
+      100849,
+      22016,
+      462650,
+      462651,
+      74179
+    ],
+    "target": 175923,
+    "top_items": [
+      20692,
+      118223,
+      3229,
+      9637,
+      140028,
+      72142,
+      444590,
+      3476,
+      3379,
+      9636
+    ],
+    "agent_weights": {
+      "long": 0.626581,
+      "short": 0.373419
+    },
+    "recommendation": {
+      "item_index": 20692,
+      "item_text": "Marabu Watercolor Crayons Set - 26 Buttery Smooth Art Crayons - Ignite Your Imagination with Vivid, Water Soluble Crayons for Mixed Media Journals & Watercolor Paper Office Products Versatile Art Crayons - Marabu watercolor crayons are perfect for mixed media projects on canvas, paper, fabric, wood, and more; ideal for artists and hobbyists of all skill levels. High-Quality Pigments - 26 buttery-smooth, wax crayons with rich, vibrant colors that blend easily for stunning mixed media artwork and professional results. Water Soluble & Blendable - Create beautiful watercolor effects, blend colors seamlessly, and use wet or dry techniques with our unique water soluble crayons for endless artistic possibilities. Colorless Blender - Easily achieve smooth color transitions and enhance your artwork with the included colorless blender, perfect for shaping, stamping, and accenting your creations. Convenient Storage & Portable - Durable, retractable holders with ergonomic grips and protective caps make these watercolor crayons easy to use, store, and take on-the-go. In a world of color so bold and bright, Marabu's watercolor crayons take flight. With 26 hues to choose from, your heart will race, For mixed media magic, they're the perfect base.  From canvas and paper to fabric and wood, These versatile crayons make your art look so good. Wax-based and buttery, their pigments so rich, With each vibrant stroke, you'll unleash your artistic itch.  Water soluble wonders that blend with ease, Create stunning effects, sure to please. Wet or dry techniques, the choice is yours, Unlocking endless possibilities, opening doors.  A colorless blender, a gift indeed, Helping transitions and accents succeed. Shape, stamp, and blend with this marvelous tool, Witness your artwork transform, oh so cool.  Retractable holders, ergonomic grips, Protective caps for those creative trips. Portable and compact, art on-the-go, Let your imagination run wild, let it flow.  Mixed media journal, backgrounds, or fine art, Marabu crayons play a crucial part. So dive into the world where colors entwine, And let your artistic visions brilliantly shine.  With Marabu's crayons, creativity unfurls, Perfect for artists, hobbyists, and even young girls. So, pick up a set and let the magic begin, Discover the joy of creating, a world deep within.  As you explore the colors, don't forget to glance, At Marabu's Shimmery Art Crayons, for a sparkly dance. Recently released, these dazzling hues, Add a touch of shimmer to all that you choose. In your mixed media journey, a delightful surprise, Let these radiant crayons be the twinkle in your eyes. Combine them with our set for an enchanting display, And watch your art shimmer, shining all the way.",
+      "reason": "CLEANER – The built-in brush cleaner is designed to clean brushes and paintbrushes. The brush cleaner is made of silicone, which is non-toxic and safe for use with children."
+    }
+  },
+  {
+    "user_index": 9,
+    "history": [
+      33717,
+      3320,
+      15977,
+      14913,
+      4015,
+      264754,
+      104272,
+      3177,
+      43722
+    ],
+    "target": 370219,
+    "top_items": [
+      90693,
+      183137,
+      91598,
+      78567,
+      138147,
+      233589,
+      401803,
+      140517,
+      29659,
+      24784
+    ],
+    "agent_weights": {
+      "long": 0.582907,
+      "short": 0.417093
+    },
+    "recommendation": {
+      "item_index": 90693,
+      "item_text": "HTVRONT Clear HTV Vinyl for Sublimation - 10 Pack 12\"x12\" Glossy Sublimation Vinyl - Vivid Colors Clear Dye Sub HTV for Light-Colored Cotton Fabric Amazon Home 👕【Cotton Fabric Sublimation】- If you are trying sublimation on cotton fabric, our glossy sublimation vinyl is an incredible alternative. With the help of this clear htv sheets, you can easily do sublimation on cotton T-shirts, tote bags, pillows, aprons and more. ✨【Vivid & Bright Colors】- With over 98% high transfer rate, this clear vinyl is your must-have for sublimation designs on cotton fabric. You will definitely love the stunning, bright and crisp results of every sublimation project! ✂️【Easy to Use】- Compared with sublimation spray for cotton shirts (uneven coating, fading and yellowing), our clear sublimation vinyl is much easier to use. Firstly cut the clear htv vinyl via Cricut or Silhoutte, and proceed with heat transfer, then layer sublimation paper, you could finish unique and complicated designs effortlessly. ☀️【Washable & Non-fading】- HTVRONT sublimation htv is your go-to choice for long-lasting projects. This clear iron on vinyl is durable enough to withstand repeated washes and outdoor elements such as sun exposure and rain, without fading, yellowing, cracking and peeling. 💕 【Great Service】- We specialize in craft materials and tools and we have confidence with our products. Any problems with this clear HTV for sublimation, just contact us and we’re always here for you with 24/7 support.",
+      "reason": "ters. CRAFT-SIZED - This roll of EasyWeed measures in at 11.8\" wide x 10ft long— perfectly sized for compatibility with virtually any professional or craft cutter"
+    }
+  },
+  {
+    "user_index": 10,
+    "history": [
+      109472,
+      142810,
+      470096,
+      417088,
+      24474,
+      2370,
+      38793,
+      200463,
+      470097,
+      13493,
+      470098,
+      297436
+    ],
+    "target": 154729,
+    "top_items": [
+      324424,
+      487796,
+      474954,
+      423023,
+      224841,
+      51973,
+      469050,
+      482300,
+      286019,
+      430970
+    ],
+    "agent_weights": {
+      "long": 0.748536,
+      "short": 0.251464
+    },
+    "recommendation": {
+      "item_index": 324424,
+      "item_text": "Merry Christmas Metal Die Cuts, Merry Christmas Cutting Dies Cut Stencils DIY Scrapbooking Cards Decorative Embossing Paper Dies for Album Card Making Scrapbooking Amazon Home ♛Material: Made of 100% Carbon Steel, High-Quality Thin Metal Cutting Dies, detailed and delicate, embossing dies for graduation craftsman homemade greeting card making precisely. ♛Shapes: Merry Christmas shape, Size: 11.6 * 7.3cm/4.6 *2.9inch(Approx). Merry Christmas Frame Cutting Dies Cut Stencils for DIY Scrapbooking Used for Diary Decoration Template Diy Greeting Card Handmade. ♛Perfect DIY Gifts：Perfect for Creating Gift This beautiful design is a stunning way to impress your loved ones, adding a wonderfully intricate feature to embellish your papercraft projects. This will be perfect for cards celebrating a range of occasions. You'll have the perfect die-cut design to add to your papercraft masterpieces! ♛Features: Easy to Use, Durable, Paper Embossing Tool Perfect DIY tool for greeting card, invitation, scrapbook, photo album, etc. You can impress your friends and family with this delicate stencil, work for cards celebrating a range of occasions, you'll create something that with characteristics. ♛Wide Function for DIY: Suitable for creating crafts, extensive applications - cutting shapes punch cutting dies on for a variety of materials including paper, cardstock, chipboard, specialty paper and more! Features: ♛You can enjoy much handmade fun with your children or friends with these metal cutting dies, to have an interesting and happy holiday, also exercise your hands-on skills. ♛Superior quality thin metal cutting die made of 100% steel,good hardness and soft to touch. ♛Best for making a beautiful greeting cards. ♛It can make different shape of paper crafts. ♛Which can be used to cut, emboss or stencil. ♛These die cuts will allow you to make homemade cards, frames and cutouts.  Step for Usage: Step 1:prepare the cutting die and proper card. Step 2:cover the plastie embossing board stock. Step 3:put the cutting die and paper on die-cutting machineshake the machine arm and cut it back . Step 4:Use your cutting machine, take out and forth 3-4 times.  Specifications: Material: Carbon steel Colors: Silver Pattern: Merry Christmas Quantity: 1set Size: 11.6 * 7.3cm/4.6 *2.9inch(Approx) Notice: Due to the light and screen difference, the item's color may be slightly  different from the pictures. Please allow 0.5--1cm differences due to manual measurement. Thank you for your kindly understanding.",
+      "reason": "oring, and Stamping Kit | Altenew Pattern Play - Diamond Background Stamp Set for Paper Crafting (6\" x 8\") Personalized Layering, Coloring, and Stamping Kit"
+    }
+  },
+  {
+    "user_index": 11,
+    "history": [
+      42017,
+      227289,
+      227290,
+      18619,
+      227291,
+      227292,
+      227293,
+      115980,
+      227294,
+      105321,
+      57526,
+      27735,
+      122293,
+      4007,
+      37120,
+      227295,
+      134396,
+      183396
+    ],
+    "target": 227296,
+    "top_items": [
+      287445,
+      153594,
+      264920,
+      57287,
+      469970,
+      86170,
+      255708,
+      335353,
+      49899,
+      204978
+    ],
+    "agent_weights": {
+      "long": 0.664867,
+      "short": 0.335133
+    },
+    "recommendation": {
+      "item_index": 287445,
+      "item_text": "Rooster Inn Patchwork Multi, Quilting Fabric by the Yard Arts, Crafts & Sewing Fabric type: 100% Cotton Import Designation: Made in the USA or Imported Fabric care instructions: Machine Wash Cold/Tumble Dry Low 44'' wide. Fabric is sold by the yard and cut to order. For example, order of 1 yard (Qty=1) is 44'' x 36''. Order of 3 yards (Qty=3) is 44'' x 108''. Designed by Sally keszler for Fabri-Quilt this cotton print collection is perfect for quilting apparel and home decor accents. Colors include shades of tan black grey red taupe and cream.",
+      "reason": "a soft hand and is very versatile! It is ideal for quilting but can also be used for crafts miscellaneous sewing projects or home decor items like pillow covers and bed skirts. Fabric Type"
+    }
+  },
+  {
+    "user_index": 12,
+    "history": [
+      12410,
+      329425,
+      21200,
+      228,
+      42846,
+      131689
+    ],
+    "target": 311929,
+    "top_items": [
+      8930,
+      331592,
+      42914,
+      107774,
+      478225,
+      30113,
+      149489,
+      1750,
+      455595,
+      6030
+    ],
+    "agent_weights": {
+      "long": 0.53525,
+      "short": 0.46475
+    },
+    "recommendation": {
+      "item_index": 8930,
+      "item_text": "ARETI Diamond Painting Accessories Kits for Adults, A4 LED Light Pad Kit- Diamond Art Light Board with 5D Painting Tools Adjustable Brightness for Full Drill & Partial Drill 5D Diamond Art Arts, Crafts & Sewing",
+      "reason": "-based ink, no need to clean, no need to wash, no need to dry, no need to clean, no need to wash, no need to dry, no need to clean, no"
+    }
+  },
+  {
+    "user_index": 13,
+    "history": [
+      33696,
+      33697,
+      33698,
+      33699,
+      28379,
+      33700,
+      33701,
+      33702,
+      33703,
+      8505,
+      564,
+      694,
+      9010,
+      12227
+    ],
+    "target": 32543,
+    "top_items": [
+      486810,
+      334598,
+      489384,
+      213926,
+      456138,
+      19087,
+      12915,
+      279094,
+      2566,
+      447594
+    ],
+    "agent_weights": {
+      "long": 0.337094,
+      "short": 0.662906
+    },
+    "recommendation": {
+      "item_index": 486810,
+      "item_text": "Posca Acrylic Paint Marker Set, White Arts, Crafts & Sewing Suitable for most art and craft projects on over 50 surfaces, including wood, glass, metal, plastic, ceramic, leather and more Water-based paint is ACMI-certified non-toxic Assorted nibs for a variety of stroke widths",
+      "reason": "sun and it will light up. It is a great gift for your friends and family. Easy to use: The solar-powered flicker candle lantern is easy to use, just plug it in and"
+    }
+  },
+  {
+    "user_index": 14,
+    "history": [
+      72022,
+      20255,
+      23183,
+      110418,
+      103074
+    ],
+    "target": 2133,
+    "top_items": [
+      2141,
+      32463,
+      301292,
+      265987,
+      39535,
+      9488,
+      321537,
+      315629,
+      423507,
+      422453
+    ],
+    "agent_weights": {
+      "long": 0.431285,
+      "short": 0.568715
+    },
+    "recommendation": {
+      "item_index": 2141,
+      "item_text": "MumCraft Multipurpose Sewing Clips with Tin Box Package, Assorted Colors, Pack of 100 Arts, Crafts & Sewing ★Best Sewing Clips ! They come in sturdy Tin Gift storage box.You will never lose them! ★Make it easy to hold multiple layers of fabrics, binding objects like Quilts, and holding together multiple objects. No Pins needed for Sewing! ★Perfect for all sorts of crafts. Can be used for post notes and organize papers as paper clips or use them on rope to hang pictures or mementos on there are so many different options of how to use them. ★Each clip opens wide to hold layers of fabric and the clip base is flat for easy feeding to the presser foot.you can now sew safely with these must have clips. ★Package includes:100 Pcs. Clips Size : 2.5x0.8x1.3cm(LxWxH).Packed in many different beautiful tin boxes that will be shipped randomly.",
+      "reason": "The zippers include 40 colors, 6 pieces for black and 6white, and 1 pieces for the other 38 colors. A variety of colors to meet your needs in different projects SIZE – zippers are"
+    }
+  },
+  {
+    "user_index": 15,
+    "history": [
+      100337,
+      38742,
+      2898,
+      16895,
+      3131,
+      38741,
+      51605,
+      9415,
+      87335,
+      188175,
+      18519,
+      288657,
+      17527,
+      67472,
+      228253
+    ],
+    "target": 37685,
+    "top_items": [
+      56227,
+      9097,
+      399684,
+      7792,
+      3107,
+      190740,
+      46066,
+      34453,
+      151737,
+      5971
+    ],
+    "agent_weights": {
+      "long": 0.731442,
+      "short": 0.268558
+    },
+    "recommendation": {
+      "item_index": 56227,
+      "item_text": "Artecho Glow in the Dark Paint - Set of 6 Colors, 59 ml / 2 oz Acrylic Paint for Decoration, Art Painting, Outdoor and Indoor Art Craft, Supplies for Canvas, Rock, Wood, Waterproof, Rich Pigments for Adults, Students, Kids Tools & Home Improvement Vibrant Colors: The Artecho acrylic glow paint set comes with 6 neon and glow-in-the-dark colors, each in a 2 ounce / 59ml bottle with a convenient flip top High-Quality and Long-Lasting: Our glow & neon paint set features high-quality pigments that create a glossy finish and provide light fastness. The paint glows in the dark and fluoresces under daylight, providing a beautiful luminous effect Fast Charging and Great Luminosity: This glow & neon paint set shows great luminous effects under black light and quickly charges in the sun or lamp. For better results, we recommend using black light or LED light Suitable for Various Surfaces: Our acrylic paints are versatile and suitable for most painting surfaces including canvas, paper, wood, leather, cardboard, and crafts. For smooth surfaces, we recommend painting two or more layers or a pure color undercoat to achieve the desired fluorescent effect Perfect Gift: This paint set is a great gift for painting enthusiasts, beginners, and professionals alike. It's perfect for Christmas decorations, outdoor and indoor decorations, and makes an ideal gift for birthdays, Christmas, Thanksgiving, and more",
+      "reason": "brass. The brushes are made in the USA and are available in a variety of sizes and colors. The brushes are made in the USA and are available in a variety of sizes and colors. The brushes"
+    }
+  },
+  {
+    "user_index": 16,
+    "history": [
+      2926,
+      2757,
+      4307,
+      24038,
+      112274,
+      136313,
+      107081,
+      162018,
+      206533,
+      20018,
+      42504,
+      293268,
+      38290,
+      74411,
+      130451,
+      11989,
+      94634,
+      38171,
+      2487,
+      3363
+    ],
+    "target": 38387,
+    "top_items": [
+      266036,
+      242595,
+      2061,
+      443042,
+      144602,
+      38503,
+      348547,
+      235540,
+      407313,
+      102991
+    ],
+    "agent_weights": {
+      "long": 0.546284,
+      "short": 0.453716
+    },
+    "recommendation": {
+      "item_index": 266036,
+      "item_text": "TONIC STUDIOS 101N Nuvo Clear Mark Embossing Pad Arts, Crafts & Sewing The perfect addition to any paper crafting project This package contains 24 patterned sheets measuring 6x6 inches (6 each of 4 double-sided designs) Acid and lignin Free The perfect start to your next mixed media project. This paper pad contains Thirty-six 12x12 inch sheets some foil and acetate. Acid free. Archival quality. Imported.",
+      "reason": "the Fourth (LF1428) to create a patriotic project. Use Lawn Fawn Dies - Starry Skies (LF1377) to create a starry sky. Pair this set with"
+    }
+  },
+  {
+    "user_index": 17,
+    "history": [
+      1660,
+      8744,
+      3472,
+      32538,
+      68925,
+      87282,
+      28247,
+      91507
+    ],
+    "target": 152160,
+    "top_items": [
+      16566,
+      67430,
+      386798,
+      446794,
+      90329,
+      45155,
+      4707,
+      43040,
+      18035,
+      204150
+    ],
+    "agent_weights": {
+      "long": 0.58053,
+      "short": 0.41947
+    },
+    "recommendation": {
+      "item_index": 16566,
+      "item_text": "A4 LED Light Pad, Ultra Thin Portable LED Light Tracer, Full Range Dimmable with USB Power Cable for Artists, Sketching, Drawing, Tracing, X-ray Viewing Arts, Crafts & Sewing Higher Brightness: This LED light pad has 2 light bars inside, produces higher brightness than those only have 1 light bar. Bright enough to shine through 6 sheets of A4 printing paper. Make every detail clear for you to handle, a great choice to improve your skills. [Please remove protective film before using.] Smooth Dimmable with Touch Sensor: The LED light tracing box could provide ANY BRIGHTNESS LEVEL in range via its touch sensor switch. Just a simple long press then you could set brightness level according to your needs. Wanna handle chiaroscuro more delicately? Set higher brightness level. Wanna some soft light? Set lower brightness level. Ultra Thin and Portable: The thickness of LED light tracing pad is only 5.5mm, could easily be packed everywhere. The working vottage is DC 5V, just connect it with a laptop or a power bank then you could enjoy the drawing time anywhere and anytime! Also you could connect it with a plug when you are at home. [Wall plug not included.] Eye protection & Scratch-Resistant panel: The LED light tracer pad possesses Flicker-Free and Eco-Friendly LEDs which would protect your eyes, less fatigue you would feel. Scratch-Resistant PC panel could make it more durable and provide better experience while being used. Reliable Customer Service: Any problem please feel free to contact us for repalcement or refund. Warm Tips: There is clear protective film on pad, which protect the pad panel when shipping, please remove it before using. Bright LED light pad is now available! Wanna something to improve your darwing skills? Here is the answer! This LED light tracer is bright enough to shine through 6 sheets of A4 printing paper, make it easier to handle chiaroscuro more delicately. Help you understand how chiaroscuro comes into being and how it should be through tracing pictures or sketching. Imperceptibly raise your skill! Smooth dimmable with high brightness. This LED light tracing box could provide any brightness level in range via its touch sensor switch. Just a simple long press then you could set brightness level according to your needs.  Wanna handle chiaroscuro more delicately? Set higher brightness level. Wanna some soft light? Set lower brightness level. Portable with eye protection. The thickness of LED light tracing pad is only 7mm, could easily be packed everywhere. Working vottage is DC 5V, just connect it with a laptop or a power bank then you could enjoy the drawing time anywhere and anytime! Also you could connect it with a plug when you are at home.  This LED light tracer pad possesses Flicker-Free and Eco-Friendly LEDs which would protect your eyes, less fatigue you would feel. Warm Tips: There is clear protective film on pad, which protects the pad panel when shipping, please remove it before using. Specifications: Wattage: 5 W Material: Acrylic(Organic glass) Dimension: 13.38\" * 10.23\" * 0.21\" Active Area: 12.08\" * 8.66\" Working Voltage: DC 5V Interface: USB Pad weight: 567g Including: A4 LED light pad with USB cord * 1 Clip * 2 Anti-slip sticker * 4",
+      "reason": "gift to your friends, family, and colleagues. They will be surprised by the beautiful colors and the smooth writing. You can also use it as a gift for your kids. It is a great gift"
+    }
+  },
+  {
+    "user_index": 18,
+    "history": [
+      11270,
+      58718,
+      158829,
+      46763,
+      167,
+      13540,
+      158830
+    ],
+    "target": 106460,
+    "top_items": [
+      76225,
+      220217,
+      76132,
+      307923,
+      26509,
+      13289,
+      13870,
+      319810,
+      115901,
+      270923
+    ],
+    "agent_weights": {
+      "long": 0.528184,
+      "short": 0.471816
+    },
+    "recommendation": {
+      "item_index": 76225,
+      "item_text": "Natural Gemstone Beads Nuggets 8-10mm for Jewelry Making Loose Beads (Apatite) Amazon Home FREE SIZE, sold by one strand with 15.5 inch NOTICE: They are natural stone beads,Size and color may be a little different. The photo show many strands to help you understand more details. not finished jewelry wich means no clasp, beads only 14 Days Return for any reason. It is 15.5 inch It is natural stone. If there is any problem, please contact us before feedback. Thank you for your kindness and shopping.",
+      "reason": "-precious stones,gemstone pendants,jewelry making kits,jewelry making supplies,jewelry making tools,jewelry making kits,jew"
+    }
+  },
+  {
+    "user_index": 19,
+    "history": [
+      3331,
+      7473,
+      151657,
+      65195
+    ],
+    "target": 25644,
+    "top_items": [
+      342012,
+      87382,
+      204713,
+      58493,
+      55742,
+      10260,
+      464187,
+      320011,
+      29254,
+      303898
+    ],
+    "agent_weights": {
+      "long": 0.515155,
+      "short": 0.484845
+    },
+    "recommendation": {
+      "item_index": 342012,
+      "item_text": "New brothread 25 Colors Variegated Polyester Embroidery Machine Thread Kit 500M & New brothread 25pcs Assorted Colors 70D/2 (60WT) Prewound Bobbin Thread Plastic Size A Arts, Crafts & Sewing New brothread 25 Colors Variegated Polyester Embroidery Machine Thread Kit 500M & New brothread 25pcs Assorted Colors 70D/2 (60WT) Prewound Bobbin Thread Plastic Size A",
+      "reason": "alignment and easy application. It is also easy to remove and re-use. It is also easy to use with a variety of adhesive vinyls. It is also easy to use with a variety of"
+    }
+  }
+]

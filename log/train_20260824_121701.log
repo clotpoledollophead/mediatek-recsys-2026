@@ -1,0 +1,28 @@
+2026-08-24 12:17:01,105 | INFO | run_id=20260824_121701 seed=25252 device=cuda cache_dir=/workspace/C111950020/cache world_size=1
+2026-08-24 12:18:06,264 | INFO | users=9159 items=19450 train_edges=21109
+2026-08-24 12:18:07,232 | INFO | full train interactions per epoch=21109; full test users=9159; catalog items=19450
+2026-08-24 12:18:12,528 | INFO | epoch=1 loss=0.5253 aspect_loss=0.6280 memory_loss=1.1095 full-catalog valid Recall@10=0.0151 NDCG@10=0.0073 inference=2989.93 users/s
+2026-08-24 12:18:17,570 | INFO | epoch=2 loss=0.3503 aspect_loss=0.5690 memory_loss=1.0977 full-catalog valid Recall@10=0.0229 NDCG@10=0.0118 inference=3004.35 users/s
+2026-08-24 12:18:22,601 | INFO | epoch=3 loss=0.2496 aspect_loss=0.5428 memory_loss=1.0082 full-catalog valid Recall@10=0.0341 NDCG@10=0.0175 inference=2999.80 users/s
+2026-08-24 12:18:27,659 | INFO | epoch=4 loss=0.2463 aspect_loss=0.5460 memory_loss=1.2862 full-catalog valid Recall@10=0.0235 NDCG@10=0.0120 inference=2999.45 users/s
+2026-08-24 12:18:32,685 | INFO | epoch=5 loss=0.3326 aspect_loss=0.5431 memory_loss=2.4361 full-catalog valid Recall@10=0.0471 NDCG@10=0.0264 inference=3000.65 users/s
+2026-08-24 12:18:37,726 | INFO | epoch=6 loss=0.1561 aspect_loss=0.5338 memory_loss=1.0160 full-catalog valid Recall@10=0.0723 NDCG@10=0.0463 inference=2998.65 users/s
+2026-08-24 12:18:42,773 | INFO | epoch=7 loss=0.1256 aspect_loss=0.5318 memory_loss=0.7889 full-catalog valid Recall@10=0.0658 NDCG@10=0.0409 inference=2997.36 users/s
+2026-08-24 12:18:47,798 | INFO | epoch=8 loss=0.1628 aspect_loss=0.5322 memory_loss=1.2275 full-catalog valid Recall@10=0.0443 NDCG@10=0.0257 inference=2996.81 users/s
+2026-08-24 12:18:52,854 | INFO | epoch=9 loss=0.1455 aspect_loss=0.5319 memory_loss=1.1234 full-catalog valid Recall@10=0.0562 NDCG@10=0.0319 inference=2991.48 users/s
+2026-08-24 12:18:57,948 | INFO | epoch=10 loss=1.2748 aspect_loss=0.5910 memory_loss=17.6343 full-catalog valid Recall@10=0.0154 NDCG@10=0.0072 inference=2993.36 users/s
+2026-08-24 12:19:03,013 | INFO | epoch=11 loss=1.8986 aspect_loss=0.5940 memory_loss=29.9787 full-catalog valid Recall@10=0.0287 NDCG@10=0.0150 inference=2987.92 users/s
+2026-08-24 12:19:08,091 | INFO | epoch=12 loss=0.4793 aspect_loss=0.5525 memory_loss=6.2547 full-catalog valid Recall@10=0.0364 NDCG@10=0.0202 inference=2984.63 users/s
+2026-08-24 12:19:13,202 | INFO | epoch=13 loss=0.2896 aspect_loss=0.5524 memory_loss=3.2708 full-catalog valid Recall@10=0.0427 NDCG@10=0.0242 inference=2980.16 users/s
+2026-08-24 12:19:18,308 | INFO | epoch=14 loss=0.2671 aspect_loss=0.5444 memory_loss=3.0769 full-catalog valid Recall@10=0.0488 NDCG@10=0.0286 inference=2977.38 users/s
+2026-08-24 12:19:23,454 | INFO | epoch=15 loss=0.2620 aspect_loss=0.5472 memory_loss=3.0241 full-catalog valid Recall@10=0.0527 NDCG@10=0.0312 inference=2974.66 users/s
+2026-08-24 12:19:28,588 | INFO | epoch=16 loss=0.1705 aspect_loss=0.5331 memory_loss=1.7167 full-catalog valid Recall@10=0.0575 NDCG@10=0.0331 inference=2979.79 users/s
+2026-08-24 12:19:33,727 | INFO | epoch=17 loss=0.2117 aspect_loss=0.5469 memory_loss=2.4650 full-catalog valid Recall@10=0.0585 NDCG@10=0.0366 inference=2975.60 users/s
+2026-08-24 12:19:38,836 | INFO | epoch=18 loss=0.1459 aspect_loss=0.5297 memory_loss=1.3825 full-catalog valid Recall@10=0.0681 NDCG@10=0.0423 inference=2980.76 users/s
+2026-08-24 12:19:43,952 | INFO | epoch=19 loss=0.1510 aspect_loss=0.5312 memory_loss=1.4958 full-catalog valid Recall@10=0.0616 NDCG@10=0.0378 inference=2974.45 users/s
+2026-08-24 12:19:49,064 | INFO | epoch=20 loss=0.1594 aspect_loss=0.5327 memory_loss=1.6455 full-catalog valid Recall@10=0.0702 NDCG@10=0.0443 inference=2977.18 users/s
+2026-08-24 12:19:52,150 | INFO | TEST full-catalog Recall@10=0.0645 NDCG@10=0.0423
+2026-08-24 12:19:52,150 | INFO | full-catalog inference=2969.38 users/s, 57754440.93 user-item scores/s
+2026-08-24 12:19:52,150 | INFO | GPU memory peak: Mamba encoding allocated=0.0 MiB reserved=0.0 MiB; training allocated=5912.1 MiB reserved=12236.0 MiB; required peak allocated=5912.1 MiB
+2026-08-24 12:19:52,534 | INFO | loss curve: /workspace/C111950020/聯發科/MediaTek_2026_project/fig_outputs/loss_20260824_121701.png
+2026-08-24 12:19:52,534 | INFO | test samples: /workspace/C111950020/聯發科/MediaTek_2026_project/json_outputs/test_samples_20260824_121701.json

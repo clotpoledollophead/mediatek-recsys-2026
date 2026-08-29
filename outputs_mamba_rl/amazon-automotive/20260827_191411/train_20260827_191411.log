@@ -1,0 +1,108 @@
+2026-08-27 19:14:11,980 | INFO | run_id=20260827_191411 dataset=amazon-automotive device=cuda
+2026-08-27 19:14:11,980 | INFO | EXPERIMENT_NOTE 
+2026-08-27 19:14:11,981 | INFO | EXPERIMENT_CONFIG {"batch_size": 128, "cache_dir": "/workspace/C111950020/cache", "candidates": 64, "coordinator_epochs": 2, "coordinator_lr": 0.0002, "data_path": null, "dataset": "amazon-automotive", "device": "cuda", "dim": 128, "early_stopping_patience": 12, "entropy_coef": 0.01, "eval_batch_size": 128, "experiment_note": "", "full_catalog_supervised": false, "generate_reasons": true, "item_vector_artifact": null, "joint_lr": 5e-05, "lora_alpha": 16.0, "lora_dropout": 0.05, "lora_rank": 8, "lr_patience": 3, "max_events": null, "max_history": 100, "max_transitions": 500000, "min_rating": 4.0, "min_user_events": 5, "monitor_metric": "ndcg@10", "output_dir": "/workspace/C111950020/\u806f\u767c\u79d1/MediaTek_2026_project/outputs_mamba_rl", "popularity_alpha": 0.0, "reason_count": 20, "reason_max_new_tokens": 40, "resume_checkpoint": null, "rl_epochs": 20, "seed": 25252, "short_window": 10, "skip_mamba": false, "specialist_epochs": 3, "specialist_lr": 0.0002, "specialization_coef": 0.01, "supervised_coef": 0.1, "target_recall_at_10": 0.15, "transition_beta": 0.0, "validate_every_steps": 1000}
+2026-08-27 19:52:58,315 | INFO | users=889076 items=1412896 train_interactions=7244497
+2026-08-27 19:52:58,316 | INFO | CATALOG_PRIORS popularity_alpha=0.000000 transition_beta=0.000000 source=train_histories_only enabled=False
+2026-08-28 21:44:50,873 | INFO | ITEM_VECTOR_ARTIFACT path=/workspace/C111950020/cache/mamba_multi_agent/amazon-automotive_1412896_9eede635f1bb.pt fingerprint=9eede635f1bb
+2026-08-28 21:45:05,080 | INFO | agent_parameters={'long': 8321, 'short': 8321, 'coordinator': 7185, 'shared_projection': 327680}
+2026-08-28 21:45:12,385 | INFO | training_transitions=500000
+2026-08-28 21:45:12,386 | INFO | schedule specialist_epochs=3 coordinator_epochs=2 rl_epochs=20 validate_every_steps=1000 monitor=ndcg@10 early_stopping_patience=12
+2026-08-28 21:56:12,145 | INFO | VALID_STEP step=1000 stage=specialists epoch=1 ndcg@10=0.002700 recall@10=0.003765 improved=True
+2026-08-28 21:56:12,203 | INFO | BEST_CHECKPOINT step=1000 stage=specialists ndcg@10=0.002700 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-automotive/20260827_191411/best_validation.pt
+2026-08-28 22:07:01,319 | INFO | VALID_STEP step=2000 stage=specialists epoch=1 ndcg@10=0.000910 recall@10=0.001457 improved=False
+2026-08-28 22:17:52,043 | INFO | VALID_STEP step=3000 stage=specialists epoch=1 ndcg@10=0.000379 recall@10=0.000742 improved=False
+2026-08-28 22:20:29,102 | INFO | stage=specialists epoch=1 loss=7.412081 steps=3907 transitions/s=740.30
+2026-08-28 22:28:43,496 | INFO | VALID_STEP step=4000 stage=specialists epoch=2 ndcg@10=0.001459 recall@10=0.002244 improved=False
+2026-08-28 22:39:35,620 | INFO | VALID_STEP step=5000 stage=specialists epoch=2 ndcg@10=0.000954 recall@10=0.001651 improved=False
+2026-08-28 22:50:27,721 | INFO | VALID_STEP step=6000 stage=specialists epoch=2 ndcg@10=0.000678 recall@10=0.001288 improved=False
+2026-08-28 23:01:19,190 | INFO | VALID_STEP step=7000 stage=specialists epoch=2 ndcg@10=0.001464 recall@10=0.002477 improved=False
+2026-08-28 23:03:39,834 | INFO | stage=specialists epoch=2 loss=6.865425 steps=3907 transitions/s=745.08
+2026-08-28 23:12:13,254 | INFO | VALID_STEP step=8000 stage=specialists epoch=3 ndcg@10=0.000733 recall@10=0.001446 improved=False
+2026-08-28 23:23:03,481 | INFO | VALID_STEP step=9000 stage=specialists epoch=3 ndcg@10=0.000817 recall@10=0.001619 improved=False
+2026-08-28 23:33:53,197 | INFO | VALID_STEP step=10000 stage=specialists epoch=3 ndcg@10=0.000984 recall@10=0.001937 improved=False
+2026-08-28 23:44:45,550 | INFO | VALID_STEP step=11000 stage=specialists epoch=3 ndcg@10=0.002115 recall@10=0.003587 improved=False
+2026-08-28 23:46:49,020 | INFO | stage=specialists epoch=3 loss=6.443081 steps=3907 transitions/s=747.07
+2026-08-28 23:55:29,138 | INFO | VALID_STEP step=12000 stage=coordinator epoch=1 ndcg@10=0.001928 recall@10=0.003355 improved=False
+2026-08-28 23:55:29,138 | INFO | LEARNING_RATE step=12000 stage=coordinator lr=0.0002
+2026-08-29 00:04:54,421 | INFO | VALID_STEP step=13000 stage=coordinator epoch=1 ndcg@10=0.001971 recall@10=0.003416 improved=False
+2026-08-29 00:04:54,421 | INFO | LEARNING_RATE step=13000 stage=coordinator lr=0.0002
+2026-08-29 00:14:18,415 | INFO | VALID_STEP step=14000 stage=coordinator epoch=1 ndcg@10=0.002005 recall@10=0.003462 improved=False
+2026-08-29 00:14:18,415 | INFO | LEARNING_RATE step=14000 stage=coordinator lr=0.0002
+2026-08-29 00:23:43,727 | INFO | VALID_STEP step=15000 stage=coordinator epoch=1 ndcg@10=0.002039 recall@10=0.003507 improved=False
+2026-08-29 00:23:43,727 | INFO | LEARNING_RATE step=15000 stage=coordinator lr=0.0002
+2026-08-29 00:24:24,305 | INFO | stage=coordinator epoch=1 loss=3.110603 steps=3907 transitions/s=2022.99
+2026-08-29 00:33:12,587 | INFO | VALID_STEP step=16000 stage=coordinator epoch=2 ndcg@10=0.002058 recall@10=0.003563 improved=False
+2026-08-29 00:33:12,587 | INFO | LEARNING_RATE step=16000 stage=coordinator lr=0.0002
+2026-08-29 00:42:39,417 | INFO | VALID_STEP step=17000 stage=coordinator epoch=2 ndcg@10=0.002075 recall@10=0.003557 improved=False
+2026-08-29 00:42:39,417 | INFO | LEARNING_RATE step=17000 stage=coordinator lr=0.0002
+2026-08-29 00:52:06,850 | INFO | VALID_STEP step=18000 stage=coordinator epoch=2 ndcg@10=0.002119 recall@10=0.003631 improved=False
+2026-08-29 00:52:06,850 | INFO | LEARNING_RATE step=18000 stage=coordinator lr=0.0002
+2026-08-29 01:01:33,739 | INFO | VALID_STEP step=19000 stage=coordinator epoch=2 ndcg@10=0.002146 recall@10=0.003687 improved=False
+2026-08-29 01:01:33,740 | INFO | LEARNING_RATE step=19000 stage=coordinator lr=0.0002
+2026-08-29 01:02:07,410 | INFO | stage=coordinator epoch=2 loss=3.099820 steps=3907 transitions/s=2017.40
+2026-08-29 01:11:33,935 | INFO | VALID_STEP step=20000 stage=joint epoch=1 ndcg@10=0.003728 recall@10=0.005833 improved=True
+2026-08-29 01:11:33,969 | INFO | BEST_CHECKPOINT step=20000 stage=joint ndcg@10=0.003728 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-automotive/20260827_191411/best_validation.pt
+2026-08-29 01:11:33,969 | INFO | LEARNING_RATE step=20000 stage=joint lr=5e-05
+2026-08-29 01:22:34,205 | INFO | VALID_STEP step=21000 stage=joint epoch=1 ndcg@10=0.002383 recall@10=0.004086 improved=False
+2026-08-29 01:22:34,205 | INFO | LEARNING_RATE step=21000 stage=joint lr=5e-05
+2026-08-29 01:33:33,998 | INFO | VALID_STEP step=22000 stage=joint epoch=1 ndcg@10=0.002793 recall@10=0.004652 improved=False
+2026-08-29 01:33:33,999 | INFO | LEARNING_RATE step=22000 stage=joint lr=5e-05
+2026-08-29 01:44:31,597 | INFO | VALID_STEP step=23000 stage=joint epoch=1 ndcg@10=0.003700 recall@10=0.005863 improved=False
+2026-08-29 01:44:31,597 | INFO | LEARNING_RATE step=23000 stage=joint lr=5e-05
+2026-08-29 01:45:49,699 | INFO | stage=joint epoch=1 loss=-0.435089 steps=3907 transitions/s=720.04
+2026-08-29 01:55:31,266 | INFO | VALID_STEP step=24000 stage=joint epoch=2 ndcg@10=0.003831 recall@10=0.006060 improved=True
+2026-08-29 01:55:31,270 | INFO | BEST_CHECKPOINT step=24000 stage=joint ndcg@10=0.003831 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-automotive/20260827_191411/best_validation.pt
+2026-08-29 01:55:31,271 | INFO | LEARNING_RATE step=24000 stage=joint lr=5e-05
+2026-08-29 02:06:30,383 | INFO | VALID_STEP step=25000 stage=joint epoch=2 ndcg@10=0.004137 recall@10=0.006385 improved=True
+2026-08-29 02:06:30,387 | INFO | BEST_CHECKPOINT step=25000 stage=joint ndcg@10=0.004137 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-automotive/20260827_191411/best_validation.pt
+2026-08-29 02:06:30,387 | INFO | LEARNING_RATE step=25000 stage=joint lr=5e-05
+2026-08-29 02:17:30,168 | INFO | VALID_STEP step=26000 stage=joint epoch=2 ndcg@10=0.003853 recall@10=0.006122 improved=False
+2026-08-29 02:17:30,169 | INFO | LEARNING_RATE step=26000 stage=joint lr=5e-05
+2026-08-29 02:28:28,882 | INFO | VALID_STEP step=27000 stage=joint epoch=2 ndcg@10=0.004788 recall@10=0.007277 improved=True
+2026-08-29 02:28:28,886 | INFO | BEST_CHECKPOINT step=27000 stage=joint ndcg@10=0.004788 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-automotive/20260827_191411/best_validation.pt
+2026-08-29 02:28:28,886 | INFO | LEARNING_RATE step=27000 stage=joint lr=5e-05
+2026-08-29 02:29:32,588 | INFO | stage=joint epoch=2 loss=-0.478231 steps=3907 transitions/s=715.40
+2026-08-29 02:39:30,677 | INFO | VALID_STEP step=28000 stage=joint epoch=3 ndcg@10=0.004798 recall@10=0.007362 improved=True
+2026-08-29 02:39:30,681 | INFO | BEST_CHECKPOINT step=28000 stage=joint ndcg@10=0.004798 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-automotive/20260827_191411/best_validation.pt
+2026-08-29 02:39:30,681 | INFO | LEARNING_RATE step=28000 stage=joint lr=5e-05
+2026-08-29 02:50:32,035 | INFO | VALID_STEP step=29000 stage=joint epoch=3 ndcg@10=0.005325 recall@10=0.007967 improved=True
+2026-08-29 02:50:32,040 | INFO | BEST_CHECKPOINT step=29000 stage=joint ndcg@10=0.005325 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-automotive/20260827_191411/best_validation.pt
+2026-08-29 02:50:32,040 | INFO | LEARNING_RATE step=29000 stage=joint lr=5e-05
+2026-08-29 03:01:32,279 | INFO | VALID_STEP step=30000 stage=joint epoch=3 ndcg@10=0.005433 recall@10=0.008147 improved=True
+2026-08-29 03:01:32,283 | INFO | BEST_CHECKPOINT step=30000 stage=joint ndcg@10=0.005433 path=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-automotive/20260827_191411/best_validation.pt
+2026-08-29 03:01:32,283 | INFO | LEARNING_RATE step=30000 stage=joint lr=5e-05
+2026-08-29 03:12:34,942 | INFO | VALID_STEP step=31000 stage=joint epoch=3 ndcg@10=0.004208 recall@10=0.006688 improved=False
+2026-08-29 03:12:34,943 | INFO | LEARNING_RATE step=31000 stage=joint lr=5e-05
+2026-08-29 03:13:21,014 | INFO | stage=joint epoch=3 loss=-0.487361 steps=3907 transitions/s=714.60
+2026-08-29 03:23:35,735 | INFO | VALID_STEP step=32000 stage=joint epoch=4 ndcg@10=0.004291 recall@10=0.006852 improved=False
+2026-08-29 03:23:35,736 | INFO | LEARNING_RATE step=32000 stage=joint lr=5e-05
+2026-08-29 03:34:36,693 | INFO | VALID_STEP step=33000 stage=joint epoch=4 ndcg@10=0.004448 recall@10=0.007047 improved=False
+2026-08-29 03:34:36,693 | INFO | LEARNING_RATE step=33000 stage=joint lr=5e-05
+2026-08-29 03:45:37,646 | INFO | VALID_STEP step=34000 stage=joint epoch=4 ndcg@10=0.004459 recall@10=0.007071 improved=False
+2026-08-29 03:45:37,646 | INFO | LEARNING_RATE step=34000 stage=joint lr=2.5e-05
+2026-08-29 03:56:32,704 | INFO | VALID_STEP step=35000 stage=joint epoch=4 ndcg@10=0.003973 recall@10=0.006454 improved=False
+2026-08-29 03:56:32,705 | INFO | LEARNING_RATE step=35000 stage=joint lr=2.5e-05
+2026-08-29 03:57:01,644 | INFO | stage=joint epoch=4 loss=-0.482985 steps=3907 transitions/s=718.91
+2026-08-29 04:07:32,493 | INFO | VALID_STEP step=36000 stage=joint epoch=5 ndcg@10=0.004093 recall@10=0.006675 improved=False
+2026-08-29 04:07:32,494 | INFO | LEARNING_RATE step=36000 stage=joint lr=2.5e-05
+2026-08-29 04:18:31,964 | INFO | VALID_STEP step=37000 stage=joint epoch=5 ndcg@10=0.004683 recall@10=0.007405 improved=False
+2026-08-29 04:18:31,964 | INFO | LEARNING_RATE step=37000 stage=joint lr=2.5e-05
+2026-08-29 04:29:30,225 | INFO | VALID_STEP step=38000 stage=joint epoch=5 ndcg@10=0.004260 recall@10=0.006903 improved=False
+2026-08-29 04:29:30,225 | INFO | LEARNING_RATE step=38000 stage=joint lr=1.25e-05
+2026-08-29 04:40:31,320 | INFO | VALID_STEP step=39000 stage=joint epoch=5 ndcg@10=0.004809 recall@10=0.007638 improved=False
+2026-08-29 04:40:31,321 | INFO | LEARNING_RATE step=39000 stage=joint lr=1.25e-05
+2026-08-29 04:40:44,329 | INFO | stage=joint epoch=5 loss=-0.480974 steps=3907 transitions/s=716.01
+2026-08-29 04:51:32,204 | INFO | VALID_STEP step=40000 stage=joint epoch=6 ndcg@10=0.004534 recall@10=0.007261 improved=False
+2026-08-29 04:51:32,204 | INFO | LEARNING_RATE step=40000 stage=joint lr=1.25e-05
+2026-08-29 05:02:31,900 | INFO | VALID_STEP step=41000 stage=joint epoch=6 ndcg@10=0.004679 recall@10=0.007437 improved=False
+2026-08-29 05:02:31,900 | INFO | LEARNING_RATE step=41000 stage=joint lr=1.25e-05
+2026-08-29 05:13:32,335 | INFO | VALID_STEP step=42000 stage=joint epoch=6 ndcg@10=0.004352 recall@10=0.007038 improved=False
+2026-08-29 05:13:32,335 | INFO | LEARNING_RATE step=42000 stage=joint lr=6.25e-06
+2026-08-29 05:13:32,335 | INFO | EARLY_STOP step=42000 checks_without_improvement=12 best_step=30000 best_ndcg@10=0.005433
+2026-08-29 05:13:32,336 | INFO | stage=joint epoch=6 loss=-0.484197 steps=2930 transitions/s=715.70
+2026-08-29 05:21:34,270 | INFO | VALID_STEP step=42000 stage=final epoch=0 ndcg@10=0.004352 recall@10=0.007038 improved=False
+2026-08-29 05:21:34,271 | INFO | RESTORE_BEST step=30000 stage=joint ndcg@10=0.005433
+2026-08-29 05:37:45,120 | INFO | VALID_BEST {"ndcg@10": 0.005433273739250197, "ndcg@5": 0.00479375638945257, "recall@10": 0.008146660128043047, "recall@5": 0.006160328250903185, "scores_per_second": 2607979380.0215807, "users_per_second": 1845.8395947200506}
+2026-08-29 05:37:45,120 | INFO | TEST_FINAL {"ndcg@10": 0.009490764300466307, "ndcg@5": 0.00866622818536478, "recall@10": 0.013397054919939352, "recall@5": 0.010840468081468851, "scores_per_second": 2571847223.5092297, "users_per_second": 1820.2664764492429}
+2026-08-29 05:37:45,120 | INFO | TARGET_RESULT metric=recall@10 target=>0.150000 actual=0.013397 achieved=False
+2026-08-29 05:39:59,262 | INFO | outputs=/workspace/C111950020/聯發科/MediaTek_2026_project/outputs_mamba_rl/amazon-automotive/20260827_191411

@@ -10,7 +10,7 @@ set -euo pipefail
 DATASET="${1:-movielens-1m}"
 CUDA_ID="${2:-0}"
 DATA_PATH="${3:-}"
-CACHE_DIR="${CACHE_DIR:-/workspace/P78123011/cache}"
+CACHE_DIR="${CACHE_DIR:-/workspace/C111950020/cache}"
 BATCH_SIZE="${BATCH_SIZE:-128}"
 EVAL_BATCH_SIZE="${EVAL_BATCH_SIZE:-128}"
 SPECIALIST_EPOCHS="${SPECIALIST_EPOCHS:-3}"

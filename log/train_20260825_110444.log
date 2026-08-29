@@ -1,0 +1,13 @@
+2026-08-25 11:04:44,755 | INFO | run_id=20260825_110444 seed=25252 device=cuda cache_dir=/workspace/C111950020/cache world_size=1
+2026-08-25 11:05:47,778 | INFO | users=9159 items=19450 train_edges=21109
+2026-08-25 11:05:48,885 | INFO | full train interactions per epoch=21109; full test users=9159; catalog items=19450
+2026-08-25 11:05:59,978 | INFO | epoch=1 loss=0.5274 memory_loss=0.9881 item_vec_norm=9.3853/15.1964 full-catalog valid Recall@10=0.0122 NDCG@10=0.0061 inference=1467.64 users/s
+2026-08-25 11:06:10,758 | INFO | epoch=2 loss=0.3647 memory_loss=0.9305 item_vec_norm=13.7768/20.5845 full-catalog valid Recall@10=0.0163 NDCG@10=0.0078 inference=1548.36 users/s
+2026-08-25 11:06:21,489 | INFO | epoch=3 loss=0.4266 memory_loss=1.6659 item_vec_norm=14.6890/25.5586 full-catalog valid Recall@10=0.0235 NDCG@10=0.0126 inference=1605.80 users/s
+2026-08-25 11:06:32,221 | INFO | epoch=4 loss=0.2137 memory_loss=1.0184 item_vec_norm=16.6767/27.0711 full-catalog valid Recall@10=0.0269 NDCG@10=0.0144 inference=1687.08 users/s
+2026-08-25 11:06:42,933 | INFO | epoch=5 loss=0.1446 memory_loss=0.7618 item_vec_norm=17.4109/27.9778 full-catalog valid Recall@10=0.0421 NDCG@10=0.0239 inference=1754.57 users/s
+2026-08-25 11:06:53,615 | INFO | epoch=6 loss=0.1110 memory_loss=0.6273 item_vec_norm=17.1525/29.4396 full-catalog valid Recall@10=0.0444 NDCG@10=0.0256 inference=1823.68 users/s
+2026-08-25 11:07:04,302 | INFO | epoch=7 loss=0.1215 memory_loss=0.7468 item_vec_norm=18.4231/30.1412 full-catalog valid Recall@10=0.0388 NDCG@10=0.0214 inference=1872.43 users/s
+2026-08-25 11:07:15,209 | INFO | epoch=8 loss=0.2945 memory_loss=2.5258 item_vec_norm=34.9297/43.3682 full-catalog valid Recall@10=0.0134 NDCG@10=0.0075 inference=1789.19 users/s
+2026-08-25 11:07:26,158 | INFO | epoch=9 loss=0.4973 memory_loss=5.4705 item_vec_norm=33.4258/50.9662 full-catalog valid Recall@10=0.0332 NDCG@10=0.0174 inference=1716.07 users/s
+2026-08-25 11:07:37,070 | INFO | epoch=10 loss=0.2575 memory_loss=2.8119 item_vec_norm=27.4631/44.9239 full-catalog valid Recall@10=0.0498 NDCG@10=0.0289 inference=1649.79 users/s

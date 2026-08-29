@@ -1,0 +1,750 @@
+[
+  {
+    "user_index": 0,
+    "history": [
+      443,
+      272,
+      72,
+      1022,
+      73,
+      435,
+      5168,
+      531,
+      391,
+      418,
+      534,
+      923,
+      2213,
+      1002,
+      351
+    ],
+    "target": 354,
+    "top_items": [
+      53,
+      129,
+      2211,
+      1898,
+      1764,
+      1006,
+      168,
+      6053,
+      1088,
+      118
+    ],
+    "agent_weights": {
+      "long": 0.523938,
+      "short": 0.476062
+    },
+    "recommendation": {
+      "item_index": 53,
+      "item_text": "invisibobble Sprunchie Spiral Hair Ring - True Black - Scrunchie Stylish Bracelet, Strong Elastic Grip Coil Accessories for Women - Gentle for Girls Teens and Thick Hair All Beauty",
+      "reason": "able heat control: The heat control is adjustable from low to high, so you can get the perfect curls for your hair type. The heat control is adjustable from low to high, so you can"
+    }
+  },
+  {
+    "user_index": 1,
+    "history": [
+      1408,
+      1409,
+      1410,
+      1411,
+      1412,
+      1413
+    ],
+    "target": 1414,
+    "top_items": [
+      6950,
+      3343,
+      174,
+      1135,
+      3549,
+      6333,
+      2077,
+      5644,
+      1017,
+      3111
+    ],
+    "agent_weights": {
+      "long": 0.47929,
+      "short": 0.52071
+    },
+    "recommendation": {
+      "item_index": 6950,
+      "item_text": "Amabella Allure Eye Serum 0.5 fl oz All Beauty",
+      "reason": "image.\n\nAll Beauty | Winzfred Women's Eau De Parfum Spray by Watermark Beauty All Beauty There's no alliance between Watermark Beauty and the manufacturer of"
+    }
+  },
+  {
+    "user_index": 2,
+    "history": [
+      5876,
+      5876,
+      5877,
+      5877,
+      5878
+    ],
+    "target": 5878,
+    "top_items": [
+      5878,
+      5133,
+      5538,
+      6445,
+      3438,
+      4254,
+      276,
+      4940,
+      6448,
+      2526
+    ],
+    "agent_weights": {
+      "long": 0.501949,
+      "short": 0.498051
+    },
+    "recommendation": {
+      "item_index": 5878,
+      "item_text": "KGBFASS Bun Hair Piece Straight Drawstring Ponytails Hairpieces Synthetic Clip in Short Chignon Updo Scrunchies Hair Extensions for Girls(Nature Color) All Beauty",
+      "reason": "FASS Bun Hair Piece Straight Drawstring Ponytails Hairpieces Synthetic Clip in Short Chignon Updo Scrunchies Hair Extensions for Girls(Nature Color) All"
+    }
+  },
+  {
+    "user_index": 3,
+    "history": [
+      1898,
+      4317,
+      1048,
+      5260
+    ],
+    "target": 3085,
+    "top_items": [
+      338,
+      5972,
+      1804,
+      1107,
+      516,
+      3781,
+      704,
+      927,
+      5125,
+      239
+    ],
+    "agent_weights": {
+      "long": 0.544166,
+      "short": 0.455834
+    },
+    "recommendation": {
+      "item_index": 338,
+      "item_text": "Retinol Anti-aging Night Cream, Face Moisturizer for Anti-aging, Firming, Moisturizing With 3% Retinol, 2% Hyaluronic Acid, Polypeptides, Fullerenes, Vitamin C and E-American Brand All Beauty 【Anti Aging Moisturizer for Face】 - Designed in the U.S., Advanced Moisturizing Cream, filled with potent Anti-aging, Anti-oxidation, Repairing ingredients: Retinol, Polypeptides, Hyaluronic Acid, Fullerenes, Vitamin C and Vitamin E. Solve the skin with fine lines, dryness, uneven and dull complexion problem. This formula helps skin appear firmer and youthful looking! 【Anti Wrinkle Retinol Cream for Face】- 3% Retinyl Palmitate+Palmitoyl Tripeptide-5, which is different from other single formula face firming cream, this combine is promote the skin to produce collagen, will shortly improve skin elasticity, firmness and strength within 28days. 【100% Natural Hyaluronic Acid Moisturizer Cream】- 2% Triple Molecules Hyaluronic Acid which is from Sweden, include low, medium and high-weight Hyaluronic Acid molecules penetrate deeper into the skin’s structure, providing maximum hydration the whole day. 【Light, Non-greasy Retinol Night Cream for Face】- We only select high quality raw materials, the skin can fast absorb. The texture is like water cream. 97% of Go May customers falling in love with this moisturizer face cream as soon as they own it. ADD IN YOUR CART!! You will achieving the beautiful, smooth skin you've always dreamed of. 【Perfect for All Skin Types】- It is hypoallergenic, NOT contain alcohol, sulfates, parabens. Gentle enough for oily skin, dry skin, combination skin and sensitive skin. Please contact us if you have any questions - our customer support team is 24/7 ready to assist you.",
+      "reason": "occasions, such as bridal shower, bridesmaid gifts, bridesmaid gifts, bridesmaid gifts, bridesmaid gifts, bridesmaid gifts, bridesmaid gifts, brides"
+    }
+  },
+  {
+    "user_index": 4,
+    "history": [
+      3937,
+      512,
+      434,
+      513,
+      984,
+      3938,
+      3939,
+      3940,
+      1804,
+      3685,
+      3941,
+      1975
+    ],
+    "target": 61,
+    "top_items": [
+      246,
+      3655,
+      191,
+      4405,
+      502,
+      2390,
+      2623,
+      5308,
+      1805,
+      5370
+    ],
+    "agent_weights": {
+      "long": 0.539105,
+      "short": 0.460895
+    },
+    "recommendation": {
+      "item_index": 246,
+      "item_text": "MU TENUTO Berceuse Water Gel Cream (2.36 fl. oz.) - Hypoallergenic Refreshing & Hydrating Facial Gel Cream with Natural Ingredients, Night Skin Care by Classical Music, Comfortable Lavender Fragrances All Beauty",
+      "reason": "ynthetic Hair Wigs Wigs for Black Women Wigs for Black Women Wigs for Black Women Wigs for Black Women Wigs for Black Women Wigs for Black Women Wigs for Black Women W"
+    }
+  },
+  {
+    "user_index": 5,
+    "history": [
+      804,
+      6685,
+      95,
+      1192,
+      760,
+      6686,
+      80,
+      399,
+      81,
+      397,
+      1948
+    ],
+    "target": 1170,
+    "top_items": [
+      1322,
+      4546,
+      57,
+      1734,
+      6126,
+      6787,
+      6322,
+      1680,
+      3034,
+      5250
+    ],
+    "agent_weights": {
+      "long": 0.502853,
+      "short": 0.497147
+    },
+    "recommendation": {
+      "item_index": 1322,
+      "item_text": "Earth Essence Soap Sampler - Boxed Set of 4 Assorted Scents All Beauty",
+      "reason": "posable Nail File, Nail File, Nail File, Nail File, Nail File, Nail File, Nail File, Nail File, Nail File, Nail File"
+    }
+  },
+  {
+    "user_index": 6,
+    "history": [
+      2833,
+      2834,
+      2835,
+      2836,
+      2837,
+      2838,
+      2839,
+      2840
+    ],
+    "target": 2841,
+    "top_items": [
+      4433,
+      4814,
+      4573,
+      3777,
+      1752,
+      1878,
+      3561,
+      1386,
+      1924,
+      2103
+    ],
+    "agent_weights": {
+      "long": 0.52406,
+      "short": 0.47594
+    },
+    "recommendation": {
+      "item_index": 4433,
+      "item_text": "Set of 6 Electric Makeup Brush USB Rechargeable Automatic Rotating 360 Rotation Brush Applicator with 2 Detachable Bases, 2 Brush Heads for Foundation and Powder Brushes, Charging Cable All Beauty",
+      "reason": ". All Beauty | Makeup Primer for Face, GPGP GREENPEOPLE Face Primer for Oily Skin - Blur + Pore Minimizer, Shine Control Make Up Primer to"
+    }
+  },
+  {
+    "user_index": 7,
+    "history": [
+      5790,
+      5790,
+      5790,
+      5791,
+      5791
+    ],
+    "target": 5791,
+    "top_items": [
+      5791,
+      6920,
+      2490,
+      2652,
+      6898,
+      6646,
+      6923,
+      1693,
+      4413,
+      4990
+    ],
+    "agent_weights": {
+      "long": 0.473672,
+      "short": 0.526328
+    },
+    "recommendation": {
+      "item_index": 5791,
+      "item_text": "40 Pairs False Eyelashes Wholesale D Curl Strip Lashes Bulk False Lashes Natural Look Wispy Eye Lashes 8 Mixed Styles Faux Mink Lashes Volume Fluffy Eyelashes Pack All Beauty",
+      "reason": "Faux Mink Lashes Volume Fluffy Eyelashes Pack All Beauty | 40 Pairs False Eyelashes Wholesale D Curl Strip Lashes Bulk False Lashes Natural Look Wispy"
+    }
+  },
+  {
+    "user_index": 8,
+    "history": [
+      6762,
+      846,
+      4249,
+      154,
+      1106,
+      5923,
+      3807,
+      1258,
+      5000,
+      6763,
+      2948,
+      4316,
+      6764,
+      2479,
+      3536,
+      253
+    ],
+    "target": 6746,
+    "top_items": [
+      1929,
+      5317,
+      481,
+      64,
+      5783,
+      2395,
+      99,
+      1261,
+      2829,
+      5369
+    ],
+    "agent_weights": {
+      "long": 0.532121,
+      "short": 0.467879
+    },
+    "recommendation": {
+      "item_index": 1929,
+      "item_text": "Organix Sulfate Free Hydrate & Color Reviving + Lavender Luminescent Platinum Shampoo 13 Oz and Conditioner 13 Oz 'Set' All Beauty",
+      "reason": "All Beauty | PENEBELLA Eye Cream - Under Eye Cream for Dark Circles and Puffiness - Hyaluronic Acid All Beauty | PENEBELLA Eye Cream - Under"
+    }
+  },
+  {
+    "user_index": 9,
+    "history": [
+      556,
+      170,
+      2232,
+      311,
+      308,
+      3005,
+      749
+    ],
+    "target": 3642,
+    "top_items": [
+      976,
+      2938,
+      5104,
+      6674,
+      2759,
+      271,
+      6975,
+      2837,
+      2152,
+      2763
+    ],
+    "agent_weights": {
+      "long": 0.541348,
+      "short": 0.458652
+    },
+    "recommendation": {
+      "item_index": 976,
+      "item_text": "YERMA Makeup Face Primer with Brush - Instant Brightening and Whitening, Minimize Pores and Fine Lines, Natural Ingredients Moisturizing Primer for All Skin Types, Illuminate and smooth skin surface All Beauty",
+      "reason": "�This Mascara is specially formulated to provide a smooth, even application and to prevent clumping and smudging. It is also free of silicone, parabens, and other harmful ingredients"
+    }
+  },
+  {
+    "user_index": 10,
+    "history": [
+      4417,
+      161,
+      1163,
+      4061,
+      1784,
+      817
+    ],
+    "target": 3735,
+    "top_items": [
+      497,
+      365,
+      3907,
+      2141,
+      3450,
+      494,
+      920,
+      505,
+      171,
+      241
+    ],
+    "agent_weights": {
+      "long": 0.54256,
+      "short": 0.45744
+    },
+    "recommendation": {
+      "item_index": 497,
+      "item_text": "Argan Magic 100% Pure Argan Oil – Moisturizing Oil that Infuses Skin with Enriched Hydration | Leaves Skin Restored & Refreshed | Non-Greasy | Rich in Vitamin E | Made in USA | Cruelty Free (2 oz) All Beauty",
+      "reason": "Moisturizing Face Cream | So'Bio Étic | Moisturizing Fresh Gel Cream | Organic Face Moisturizer for Dry Skin | 24 hr Hydrating, Balancing &"
+    }
+  },
+  {
+    "user_index": 11,
+    "history": [
+      65,
+      31,
+      799,
+      3716,
+      165,
+      915,
+      809
+    ],
+    "target": 3530,
+    "top_items": [
+      2930,
+      1275,
+      1627,
+      1211,
+      3990,
+      3533,
+      5039,
+      6764,
+      2902,
+      1454
+    ],
+    "agent_weights": {
+      "long": 0.532273,
+      "short": 0.467727
+    },
+    "recommendation": {
+      "item_index": 2930,
+      "item_text": "NEW Challenger Men's Rinse Free Hand Wash - 1oz - Portable, 30% Alcohol Hand Wash both Cleans & Moisturizes. Hydrates Hands, Forearms, & Skin - Cleansing 30% Alc. Based Formula Washes and Nourishes All Beauty What It Does: Who It’s For: How It Works: Key Ingredients: Who We Are:",
+      "reason": "from 300°F to 450°F. You can choose the temperature that best suits your hair type and style. 【Easy to Use】 The Hair Straightener is easy to use"
+    }
+  },
+  {
+    "user_index": 12,
+    "history": [
+      5903,
+      5904,
+      5905,
+      5906
+    ],
+    "target": 5907,
+    "top_items": [
+      3596,
+      3756,
+      3819,
+      4742,
+      4682,
+      3984,
+      3825,
+      2313,
+      1594,
+      6233
+    ],
+    "agent_weights": {
+      "long": 0.456531,
+      "short": 0.543469
+    },
+    "recommendation": {
+      "item_index": 3596,
+      "item_text": "DND 566 Red Rock, AZ Gel & Matching Polish Set - DND Gel & Lacquer All Beauty",
+      "reason": "are perfect for travel, beauty, and home use. The bottle is made of high-quality polyethylene plastic, which is durable and easy to clean. The bottle is leak-proof and can be used"
+    }
+  },
+  {
+    "user_index": 13,
+    "history": [
+      772,
+      317,
+      119,
+      773,
+      79,
+      774,
+      775,
+      776,
+      777,
+      778,
+      779,
+      780,
+      209,
+      781,
+      144,
+      782,
+      783,
+      784,
+      785,
+      786,
+      787
+    ],
+    "target": 788,
+    "top_items": [
+      1018,
+      1850,
+      928,
+      420,
+      1455,
+      102,
+      1951,
+      80,
+      1849,
+      537
+    ],
+    "agent_weights": {
+      "long": 0.537527,
+      "short": 0.462473
+    },
+    "recommendation": {
+      "item_index": 1018,
+      "item_text": "PARASOL Calm+Natural Baby Shampoo & Body Wash - All Natural, Plant-Based, Moisturizing, No Parabens or Fragrences (Lavender) 1 pack, 8 Fl Oz All Beauty Plant-based, two-in-one formula is extra gentle for sensitive skin of all ages Soothes and nurtures delicate skin with 100% pure, therapeutic-grade essential oils Calming lavender scent Awarded 5-star certification by Dermatest research institute Tear-free; ophthalmologist-tested Wheat- and nut-free Certified cruelty-free—never tested on animals Made in the USA Directions: Wet baby’s hair and body with warm water; apply shampoo-wash, lather and rinse Ingredients: Water, Cocamidopropyl Betaine, Decyl Glucoside, Lauryl Glucoside, Cetearyl Alcohol, PEG-40 Castor Oil, Calendula Officinalis Flower Oil, Organic Lavender Oil, Chamomile Flower Oil, Stearalkonium Chloride, Caprylic/Capric Triglyceride, Glyceryl Stearate, Phenoxyethanol, Xanthan Gum, Tetrasodium Glutamate Diacetate Two-in-one shampoo and body wash with 100% pure, therapeutic-grade essential oils. Gentle, plant-based aromatic blend of lavender, chamomile and calendula oils shampoos all hair types without drying scalp, and nourishes baby’s sensitive skin as it cleans. All natural with no parabens, fragrances, petroleum, sulfates, phthalates or artificial colors.",
+      "reason": "out the clips and you can wear it as a regular hair extension. No more worry about the hair falling out. All Beauty Hair Extensions--All our hair extensions are made with high quality original material"
+    }
+  },
+  {
+    "user_index": 14,
+    "history": [
+      2794,
+      98,
+      1879,
+      97,
+      241,
+      301,
+      3025,
+      800,
+      522,
+      1548,
+      322,
+      1810,
+      2666,
+      887,
+      935,
+      1151
+    ],
+    "target": 3026,
+    "top_items": [
+      3805,
+      5119,
+      3987,
+      1269,
+      596,
+      799,
+      1902,
+      6386,
+      2902,
+      6398
+    ],
+    "agent_weights": {
+      "long": 0.524669,
+      "short": 0.475331
+    },
+    "recommendation": {
+      "item_index": 3805,
+      "item_text": "Baboo Kids Bamboo Toothbrush Soft Bristles - BPA Free Activated Charcoal - Organic Wooden Baby Tooth Brush - Eco-Friendly Biodegradable Toothbrushes for Toddlers, Child and Babies All Beauty",
+      "reason": "rate Dry Skin, Moisturize and Protect Feet, Great for After Foot Massage, After Foot Treatment, After Foot Care, After Foot Care, After Foot Care, After Foot Care,"
+    }
+  },
+  {
+    "user_index": 15,
+    "history": [
+      1761,
+      671,
+      1841,
+      1044,
+      184,
+      241,
+      514,
+      171,
+      312,
+      1971,
+      54,
+      727,
+      1216,
+      731,
+      1972,
+      1908,
+      266,
+      961,
+      330,
+      14,
+      1973,
+      58,
+      1974,
+      1975,
+      812,
+      846,
+      1970,
+      991
+    ],
+    "target": 1221,
+    "top_items": [
+      246,
+      3174,
+      161,
+      815,
+      182,
+      2447,
+      3691,
+      806,
+      5227,
+      732
+    ],
+    "agent_weights": {
+      "long": 0.532182,
+      "short": 0.467818
+    },
+    "recommendation": {
+      "item_index": 246,
+      "item_text": "MU TENUTO Berceuse Water Gel Cream (2.36 fl. oz.) - Hypoallergenic Refreshing & Hydrating Facial Gel Cream with Natural Ingredients, Night Skin Care by Classical Music, Comfortable Lavender Fragrances All Beauty",
+      "reason": "- Hyaluronic Acid is a natural moisturizer that helps to plump skin, reduce fine lines & wrinkles, and hydrate skin for a more youthful appearance.\n\nThe O"
+    }
+  },
+  {
+    "user_index": 16,
+    "history": [
+      295,
+      556,
+      5994,
+      2090,
+      722,
+      4100,
+      77,
+      720,
+      2410,
+      1202,
+      5995
+    ],
+    "target": 2947,
+    "top_items": [
+      4086,
+      728,
+      2946,
+      5107,
+      5832,
+      6692,
+      1853,
+      376,
+      879,
+      3808
+    ],
+    "agent_weights": {
+      "long": 0.511663,
+      "short": 0.488337
+    },
+    "recommendation": {
+      "item_index": 4086,
+      "item_text": "Maestee Gel Nail Polish Set - 9 Bottles-Bright Neon Nail Polish With Glossy & Matte Gel Top Coat Base Coat Soak Off UV/LED Nail Lamp 0.28oz Set-C All Beauty",
+      "reason": "This Mascara is specially formulated to provide a smooth, even application and to prevent clumping and smudging. It is also free of silicone, parabens, and other harmful ingredients."
+    }
+  },
+  {
+    "user_index": 17,
+    "history": [
+      344,
+      3945,
+      3946,
+      3947,
+      1885,
+      1171,
+      1058,
+      3948,
+      2242,
+      2766,
+      564,
+      3949,
+      162
+    ],
+    "target": 1784,
+    "top_items": [
+      987,
+      3845,
+      4338,
+      615,
+      1232,
+      1123,
+      256,
+      1105,
+      4757,
+      3674
+    ],
+    "agent_weights": {
+      "long": 0.545498,
+      "short": 0.454502
+    },
+    "recommendation": {
+      "item_index": 987,
+      "item_text": "6 pieces Hair Scarf ScrunchiesHair Ties Scarf Elastic Scrunchies for Hair Ties Scarf Bow Hair Scrunchies Scarf Bow Chiffon 2 in 1 Hair Tie Scrunchies Butterfly Scarves Chiffon Hair Bands Ponytail Holder for Women and Girls All Beauty",
+      "reason": "ler, Face Mask, Face Powder, Face Powder Brush, Face Powder Sponge, Face Powder Sponge, Face Powder Sponge, Face Powder Sponge, Face"
+    }
+  },
+  {
+    "user_index": 18,
+    "history": [
+      395,
+      396,
+      397,
+      398,
+      142,
+      399,
+      400,
+      401
+    ],
+    "target": 402,
+    "top_items": [
+      5831,
+      3928,
+      5856,
+      4771,
+      1233,
+      3965,
+      1234,
+      344,
+      3084,
+      4476
+    ],
+    "agent_weights": {
+      "long": 0.502972,
+      "short": 0.497028
+    },
+    "recommendation": {
+      "item_index": 5831,
+      "item_text": "YVVO Nail Art Studs, 3D Spinning Nail Stud Gem Decoration, DIY Copper Nail Jewelry Accessories with Glue Tape for Nails, Shoes, Clothes and Phones (Blue Triangle) All Beauty",
+      "reason": "Rose - 30g - 30g - 30g - 30g - 30g - 30g - 30g - 30g - 30g - 30g - 30g - 30g - 30g"
+    }
+  },
+  {
+    "user_index": 19,
+    "history": [
+      4578,
+      4579,
+      4580,
+      4581,
+      4582
+    ],
+    "target": 4583,
+    "top_items": [
+      604,
+      2147,
+      2145,
+      933,
+      3921,
+      2668,
+      839,
+      3357,
+      5297,
+      1988
+    ],
+    "agent_weights": {
+      "long": 0.531665,
+      "short": 0.468335
+    },
+    "recommendation": {
+      "item_index": 604,
+      "item_text": "Snowflakes Beauty Sponge Makeup Blender-Latex Free， Tear Drop Shape Sponge Flawless Coverage of Powder, Cream, Liquid. (Pink) All Beauty",
+      "reason": "room (Full Size) Sephora Formula X The System Xcel 4 Steps to Gel-Like Mani All Beauty | Air Cushion CC Cream Mushroom (Full Size) Sephora"
+    }
+  }
+]
