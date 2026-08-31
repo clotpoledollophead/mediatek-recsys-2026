@@ -208,12 +208,6 @@ RATIO_CHART_SPECS = [
         filename="ratings_per_user_top_bottom5.png",
     ),
     dict(
-        value_col="items_per_user",
-        xlabel="Items per user (catalog breadth relative to user activity)",
-        title="Items per user by category",
-        filename="items_per_user_top_bottom5.png",
-    ),
-    dict(
         value_col="m_token_per_item",
         xlabel="Metadata tokens per item (text richness for Mamba encoding)",
         title="Metadata text richness by category",
@@ -264,6 +258,15 @@ def main() -> None:
             title="Amazon Reviews 2023: category size ranked by #Item",
             filename="item_sizes_ranked.png",
             log_scale=True,
+        ),
+        # added: full-range ranked chart for items-per-user, in addition to the
+        # top/bottom-5 view (moved here from RATIO_CHART_SPECS so it also gets
+        # the full-ranking chart like the other size metrics do).
+        dict(
+            value_col="items_per_user",
+            xlabel="Items per user (avg. items bought per user)",
+            title="Amazon Reviews 2023: items bought per user by category",
+            filename="items_per_user.png",
         ),
     ]
     for chart in size_charts:
