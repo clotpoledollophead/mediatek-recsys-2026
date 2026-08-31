@@ -202,12 +202,6 @@ RATIO_CHART_SPECS = [
         filename="cold_start_risk_top_bottom5.png",
     ),
     dict(
-        value_col="ratings_per_user",
-        xlabel="Ratings per user (engagement depth)",
-        title="Ratings per user by category",
-        filename="ratings_per_user_top_bottom5.png",
-    ),
-    dict(
         value_col="m_token_per_item",
         xlabel="Metadata tokens per item (text richness for Mamba encoding)",
         title="Metadata text richness by category",
@@ -267,6 +261,15 @@ def main() -> None:
             xlabel="Items per user (avg. items bought per user)",
             title="Amazon Reviews 2023: items bought per user by category",
             filename="items_per_user.png",
+        ),
+        # added: full-range ranked chart for ratings-per-user (avg. purchase/
+        # interaction history length per user), also moved here from
+        # RATIO_CHART_SPECS for the same reason as items_per_user above.
+        dict(
+            value_col="ratings_per_user",
+            xlabel="Ratings per user (avg. purchase history length per user)",
+            title="Amazon Reviews 2023: avg. purchase history length per user by category",
+            filename="ratings_per_user.png",
         ),
     ]
     for chart in size_charts:
